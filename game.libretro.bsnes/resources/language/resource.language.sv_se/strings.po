@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.bsnes\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-26 22:01i\n"
-"PO-Revision-Date: 2026-11-02 20:47+0000\n"
+"PO-Revision-Date: 2026-11-04 02:14+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-bsnes/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.11\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - SNES / SFC (bsnes)"
@@ -171,7 +171,7 @@ msgstr "1:1 PAR (bildpunktsperfekt)"
 
 msgctxt "#30037"
 msgid "4:3 DAR"
-msgstr ""
+msgstr "4:3 DAR"
 
 msgctxt "#30038"
 msgid "Remove N lines from the top and bottom of the screen to simulate the bezel of a television of the SNES era."
@@ -199,11 +199,11 @@ msgstr "Simulerar den begränsade horisontella upplösningen hos SDTV genom att 
 
 msgctxt "#30044"
 msgid "disabled"
-msgstr ""
+msgstr "inaktiverad"
 
 msgctxt "#30045"
 msgid "enabled"
-msgstr ""
+msgstr "aktiverad"
 
 msgctxt "#30046"
 msgid "Choose between no filtering and blargg's NTSC filter with options for RF, Composite, S-Video, or RGB"
@@ -215,7 +215,7 @@ msgstr "Ingen"
 
 msgctxt "#30048"
 msgid "NTSC (RF)"
-msgstr ""
+msgstr "NTSC (RF)"
 
 msgctxt "#30049"
 msgid "NTSC (Composite)"
@@ -223,11 +223,11 @@ msgstr "NTSC (Komposit)"
 
 msgctxt "#30050"
 msgid "NTSC (S-Video)"
-msgstr ""
+msgstr "NTSC (S-Video)"
 
 msgctxt "#30051"
 msgid "NTSC (RGB)"
-msgstr ""
+msgstr "NTSC (RGB)"
 
 msgctxt "#30052"
 msgid "Adjust Luminance"
@@ -235,47 +235,47 @@ msgstr "Justera luminans"
 
 msgctxt "#30053"
 msgid "0%"
-msgstr ""
+msgstr "0 %"
 
 msgctxt "#30054"
 msgid "10%"
-msgstr ""
+msgstr "10 %"
 
 msgctxt "#30055"
 msgid "20%"
-msgstr ""
+msgstr "20 %"
 
 msgctxt "#30056"
 msgid "30%"
-msgstr ""
+msgstr "30 %"
 
 msgctxt "#30057"
 msgid "40%"
-msgstr ""
+msgstr "40 %"
 
 msgctxt "#30058"
 msgid "50%"
-msgstr ""
+msgstr "50 %"
 
 msgctxt "#30059"
 msgid "60%"
-msgstr ""
+msgstr "60 %"
 
 msgctxt "#30060"
 msgid "70%"
-msgstr ""
+msgstr "70 %"
 
 msgctxt "#30061"
 msgid "80%"
-msgstr ""
+msgstr "80 %"
 
 msgctxt "#30062"
 msgid "90%"
-msgstr ""
+msgstr "90 %"
 
 msgctxt "#30063"
 msgid "100% (Default)"
-msgstr "100% (Standard)"
+msgstr "100 % (standard)"
 
 msgctxt "#30064"
 msgid "Adjust Saturation"
@@ -283,43 +283,43 @@ msgstr "Justera färgmättnad"
 
 msgctxt "#30065"
 msgid "110%"
-msgstr ""
+msgstr "110 %"
 
 msgctxt "#30066"
 msgid "120%"
-msgstr ""
+msgstr "120 %"
 
 msgctxt "#30067"
 msgid "130%"
-msgstr ""
+msgstr "130 %"
 
 msgctxt "#30068"
 msgid "140%"
-msgstr ""
+msgstr "140 %"
 
 msgctxt "#30069"
 msgid "150%"
-msgstr ""
+msgstr "150 %"
 
 msgctxt "#30070"
 msgid "160%"
-msgstr ""
+msgstr "160 %"
 
 msgctxt "#30071"
 msgid "170%"
-msgstr ""
+msgstr "170 %"
 
 msgctxt "#30072"
 msgid "180%"
-msgstr ""
+msgstr "180 %"
 
 msgctxt "#30073"
 msgid "190%"
-msgstr ""
+msgstr "190 %"
 
 msgctxt "#30074"
 msgid "200%"
-msgstr ""
+msgstr "200 %"
 
 msgctxt "#30075"
 msgid "Adjust Gamma"
@@ -327,11 +327,11 @@ msgstr "Justera gamma"
 
 msgctxt "#30076"
 msgid "100%"
-msgstr ""
+msgstr "100 %"
 
 msgctxt "#30077"
 msgid "150% (Default)"
-msgstr "150% (standard)"
+msgstr "150 % (standard)"
 
 msgctxt "#30078"
 msgid "Enable faster emulation of the PPU at the cost of a minor reduction of accuracy. It is recommended to leave this on. NOTE: this must be enabled for the 'Deinterlace', 'No Sprite Limit' and the 'HD Mode 7' options to work."
@@ -371,7 +371,7 @@ msgstr "Emulerar en bugg i ZSNES där echo RAM behandlades som separat från APU
 
 msgctxt "#30087"
 msgid "HD Mode 7"
-msgstr ""
+msgstr "HD Mode 7"
 
 msgctxt "#30088"
 msgid "Change settings regarding Mode 7 graphics emulation."
@@ -383,35 +383,35 @@ msgstr "Öka den horisontella och vertikala upplösningen för Mode 7-grafiken s
 
 msgctxt "#30090"
 msgid "240p (1x)"
-msgstr ""
+msgstr "240p (1x)"
 
 msgctxt "#30091"
 msgid "480p (2x)"
-msgstr ""
+msgstr "480p (2x)"
 
 msgctxt "#30092"
 msgid "720p (3x)"
-msgstr ""
+msgstr "720p (3x)"
 
 msgctxt "#30093"
 msgid "960p (4x)"
-msgstr ""
+msgstr "960p (4x)"
 
 msgctxt "#30094"
 msgid "1200p (5x)"
-msgstr ""
+msgstr "1200p (5x)"
 
 msgctxt "#30095"
 msgid "1440p (6x)"
-msgstr ""
+msgstr "1440p (6x)"
 
 msgctxt "#30096"
 msgid "1680p (7x)"
-msgstr ""
+msgstr "1680p (7x)"
 
 msgctxt "#30097"
 msgid "1920p (8x)"
-msgstr ""
+msgstr "1920p (8x)"
 
 msgctxt "#30098"
 msgid "Correct the perspective of the Mode 7 graphics used in certain games by working around some limitations of the integer math used by the SNES."
@@ -483,87 +483,87 @@ msgstr "Ändra hastigheten på den emulerade hårdvaran."
 
 msgctxt "#30115"
 msgid "Overclock or downclock the CPU. Setting this value above 100% may reduce loading times and remove slowdown. Use with caution as it may also cause some games to crash or exhibit other issues."
-msgstr "Överklockning eller nerklockning av CPUn. Inställning av värdet över 100% kan minska inläsningstider och ta bort långsamheter. Använd med försiktighet eftersom det kan orsaka att spel kraschar eller upplever andra problem."
+msgstr "Överklocka eller nedklocka processorn. Om du ställer in värdet över 100 % kan inläsningstiderna minska och avmattningar försvinna. Var försiktig eftersom vissa spel kan krascha eller uppvisa andra problem."
 
 msgctxt "#30116"
 msgid "210%"
-msgstr ""
+msgstr "210 %"
 
 msgctxt "#30117"
 msgid "220%"
-msgstr ""
+msgstr "220 %"
 
 msgctxt "#30118"
 msgid "230%"
-msgstr ""
+msgstr "230 %"
 
 msgctxt "#30119"
 msgid "240%"
-msgstr ""
+msgstr "240 %"
 
 msgctxt "#30120"
 msgid "250%"
-msgstr ""
+msgstr "250 %"
 
 msgctxt "#30121"
 msgid "260%"
-msgstr ""
+msgstr "260 %"
 
 msgctxt "#30122"
 msgid "270%"
-msgstr ""
+msgstr "270 %"
 
 msgctxt "#30123"
 msgid "280%"
-msgstr ""
+msgstr "280 %"
 
 msgctxt "#30124"
 msgid "290%"
-msgstr ""
+msgstr "290 %"
 
 msgctxt "#30125"
 msgid "300%"
-msgstr ""
+msgstr "300 %"
 
 msgctxt "#30126"
 msgid "310%"
-msgstr ""
+msgstr "310 %"
 
 msgctxt "#30127"
 msgid "320%"
-msgstr ""
+msgstr "320 %"
 
 msgctxt "#30128"
 msgid "330%"
-msgstr ""
+msgstr "330 %"
 
 msgctxt "#30129"
 msgid "340%"
-msgstr ""
+msgstr "340 %"
 
 msgctxt "#30130"
 msgid "350%"
-msgstr ""
+msgstr "350 %"
 
 msgctxt "#30131"
 msgid "360%"
-msgstr ""
+msgstr "360 %"
 
 msgctxt "#30132"
 msgid "370%"
-msgstr ""
+msgstr "370 %"
 
 msgctxt "#30133"
 msgid "380%"
-msgstr ""
+msgstr "380 %"
 
 msgctxt "#30134"
 msgid "390%"
-msgstr ""
+msgstr "390 %"
 
 msgctxt "#30135"
 msgid "400%"
-msgstr ""
+msgstr "400 %"
 
 msgctxt "#30136"
 msgid "Overclock or downclock the Super Accelerator 1 (SA-1) chip. Setting this value above 100% may improve performance in games that support the SA-1 chip. Use with caution, as it may also cause some games to crash or exhibit other issues."
@@ -571,147 +571,147 @@ msgstr "Överklocka eller nedklocka Super Accelerator 1 (SA-1)-chipet. Om du st�
 
 msgctxt "#30137"
 msgid "Overclock or downclock the SuperFX coprocessor. Setting this value above 100% may improve performance in games that support the SuperFX. Use with caution, as it may also cause some games to crash or exhibit other issues."
-msgstr "Överklocka eller nedklocka SuperFX coprocessor. Om du ställer in det här värdet på över 100% kan det förbättra prestandan i spel som stöder SuperFX. Använd det med försiktighet, eftersom det också kan leda till att vissa spel kraschar eller uppvisar andra problem."
+msgstr "Överklocka eller nedklocka SuperFX-samprocessorn. Om du ställer in värdet över 100 % kan prestandan förbättras i spel som stöder SuperFX. Var försiktig eftersom vissa spel kan krascha eller uppvisa andra problem."
 
 msgctxt "#30138"
 msgid "410%"
-msgstr ""
+msgstr "410 %"
 
 msgctxt "#30139"
 msgid "420%"
-msgstr ""
+msgstr "420 %"
 
 msgctxt "#30140"
 msgid "430%"
-msgstr ""
+msgstr "430 %"
 
 msgctxt "#30141"
 msgid "440%"
-msgstr ""
+msgstr "440 %"
 
 msgctxt "#30142"
 msgid "450%"
-msgstr ""
+msgstr "450 %"
 
 msgctxt "#30143"
 msgid "460%"
-msgstr ""
+msgstr "460 %"
 
 msgctxt "#30144"
 msgid "470%"
-msgstr ""
+msgstr "470 %"
 
 msgctxt "#30145"
 msgid "480%"
-msgstr ""
+msgstr "480 %"
 
 msgctxt "#30146"
 msgid "490%"
-msgstr ""
+msgstr "490 %"
 
 msgctxt "#30147"
 msgid "500%"
-msgstr ""
+msgstr "500 %"
 
 msgctxt "#30148"
 msgid "510%"
-msgstr ""
+msgstr "510 %"
 
 msgctxt "#30149"
 msgid "520%"
-msgstr ""
+msgstr "520 %"
 
 msgctxt "#30150"
 msgid "530%"
-msgstr ""
+msgstr "530 %"
 
 msgctxt "#30151"
 msgid "540%"
-msgstr ""
+msgstr "540 %"
 
 msgctxt "#30152"
 msgid "550%"
-msgstr ""
+msgstr "550 %"
 
 msgctxt "#30153"
 msgid "560%"
-msgstr ""
+msgstr "560 %"
 
 msgctxt "#30154"
 msgid "570%"
-msgstr ""
+msgstr "570 %"
 
 msgctxt "#30155"
 msgid "580%"
-msgstr ""
+msgstr "580 %"
 
 msgctxt "#30156"
 msgid "590%"
-msgstr ""
+msgstr "590 %"
 
 msgctxt "#30157"
 msgid "600%"
-msgstr ""
+msgstr "600 %"
 
 msgctxt "#30158"
 msgid "610%"
-msgstr ""
+msgstr "610 %"
 
 msgctxt "#30159"
 msgid "620%"
-msgstr ""
+msgstr "620 %"
 
 msgctxt "#30160"
 msgid "630%"
-msgstr ""
+msgstr "630 %"
 
 msgctxt "#30161"
 msgid "640%"
-msgstr ""
+msgstr "640 %"
 
 msgctxt "#30162"
 msgid "650%"
-msgstr ""
+msgstr "650 %"
 
 msgctxt "#30163"
 msgid "660%"
-msgstr ""
+msgstr "660 %"
 
 msgctxt "#30164"
 msgid "670%"
-msgstr ""
+msgstr "670 %"
 
 msgctxt "#30165"
 msgid "680%"
-msgstr ""
+msgstr "680 %"
 
 msgctxt "#30166"
 msgid "690%"
-msgstr ""
+msgstr "690 %"
 
 msgctxt "#30167"
 msgid "700%"
-msgstr ""
+msgstr "700 %"
 
 msgctxt "#30168"
 msgid "710%"
-msgstr ""
+msgstr "710 %"
 
 msgctxt "#30169"
 msgid "720%"
-msgstr ""
+msgstr "720 %"
 
 msgctxt "#30170"
 msgid "730%"
-msgstr ""
+msgstr "730 %"
 
 msgctxt "#30171"
 msgid "740%"
-msgstr ""
+msgstr "740 %"
 
 msgctxt "#30172"
 msgid "750%"
-msgstr ""
+msgstr "750 %"
 
 msgctxt "#30173"
 msgid "760%"
@@ -735,7 +735,7 @@ msgstr "800 %"
 
 msgctxt "#30178"
 msgid "Super Game Boy"
-msgstr ""
+msgstr "Super Game Boy"
 
 msgctxt "#30179"
 msgid "Change settings regarding the Super Game Boy emulation."
@@ -747,11 +747,11 @@ msgstr "Välj föredragen Super Game Boy BIOS som ska användas med kompatibla t
 
 msgctxt "#30181"
 msgid "Super Game Boy (SGB1.sfc)"
-msgstr ""
+msgstr "Super Game Boy (SGB1.sfc)"
 
 msgctxt "#30182"
 msgid "Super Game Boy 2 (SGB2.sfc)"
-msgstr ""
+msgstr "Super Game Boy 2 (SGB2.sfc)"
 
 msgctxt "#30183"
 msgid "Hide the border when playing Super Game Boy games."
@@ -775,19 +775,19 @@ msgstr "Vänd om Super Scope-avtryckaren och markörknapparna med pekskärmens l
 
 msgctxt "#30188"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30189"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30190"
 msgid "Low"
-msgstr ""
+msgstr "Låg"
 
 msgctxt "#30191"
 msgid "High"
-msgstr ""
+msgstr "Hög"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
