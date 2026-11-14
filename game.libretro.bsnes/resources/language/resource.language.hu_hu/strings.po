@@ -836,3 +836,11 @@ msgstr "SuperFX koprocesszor"
 #~ msgctxt "#30023"
 #~ msgid "Overclocking - SuperFX Coprocessor"
 #~ msgstr "Túlhajtás - SuperFX koprocesszor"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr ""
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr ""

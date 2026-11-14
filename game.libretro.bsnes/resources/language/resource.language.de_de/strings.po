@@ -840,3 +840,15 @@ msgstr "SuperFX-Koprozessor"
 #~ msgctxt "#30002"
 #~ msgid "Crop Overscan"
 #~ msgstr "Overscan beschneiden"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr ""
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr ""
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr ""
