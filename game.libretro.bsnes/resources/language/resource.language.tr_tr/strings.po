@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "Bulanıklık Taklidi"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU (Video) - Hızlı Kip"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr "PPU (Video) - Görüntü Ayrıştırma"
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (Video) - Hareket Sınırı Yok"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU (Video) - VRAM Engelleme Yok"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP (Ses) - Hızlı Kip"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP (Ses) - Kübik İnterpolasyon"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr "DSP (Ses) - Echo Shadow RAM"
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "HD Mode 7 - Ölçek"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "HD Mode 7 - Perspektif Düzeltme"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "HD Mode 7 - Süper Örnekleme"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "HD Mode 7 - HD->SD Mozaik"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "Dahili Önden Git"
@@ -104,18 +60,6 @@ msgstr "Entropi (rastgeleleştirme)"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr "CPU Hızlı Hesaplama"
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "Hız Aşırtma - CPU"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "Hız Aşırtma - SA-1 Yardımcı İşlemci"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "Hız Aşırtma - SuperFX Yardımcı İşlemci"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -788,3 +732,115 @@ msgstr ""
 msgctxt "#30191"
 msgid "High"
 msgstr ""
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU - Hızlı Kip"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr "PPU - Görüntü Ayrıştırma"
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "PPU - Hareket Sınırı Yok"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU - VRAM Engelleme Yok"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP - Hızlı Kip"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP - Kübik İnterpolasyon"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr "DSP (Ses) - Echo Shadow RAM"
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "Ölçek"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "Perspektif Düzeltme"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "Süper Örnekleme"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "HD->SD Mozaik"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "Hız Aşırtma - CPU"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "SA-1 Yardımcı İşlemci"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "SuperFX Yardımcı İşlemci"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU (Video) - Hızlı Kip"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr "PPU (Video) - Görüntü Ayrıştırma"
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU (Video) - Hareket Sınırı Yok"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU (Video) - VRAM Engelleme Yok"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP (Ses) - Hızlı Kip"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP (Ses) - Kübik İnterpolasyon"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr "DSP (Ses) - Echo Shadow RAM"
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "HD Mode 7 - Ölçek"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "HD Mode 7 - Perspektif Düzeltme"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "HD Mode 7 - Süper Örnekleme"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "HD Mode 7 - HD->SD Mozaik"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "Hız Aşırtma - CPU"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "Hız Aşırtma - SA-1 Yardımcı İşlemci"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "Hız Aşırtma - SuperFX Yardımcı İşlemci"

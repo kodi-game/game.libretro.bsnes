@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "Elmosás emulálása"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU (Video) - gyors mód"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr ""
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (Video) - sprite limit eltávolítás"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU (Video) - nincs VRAM blokkolás"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP (Audio) - gyors mód"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP (Audio) - köbös interpoláció"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr ""
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "HD Mode 7 - méretezés"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "HD Mode 7 - perspektíva korrekció"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "HD mode 7 - felülmintavételezés"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "HD Mode 7 - HD->SD mozaik"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "Belső run-ahead"
@@ -104,18 +60,6 @@ msgstr "Entrópia (véletlenszerűség)"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr "CPU gyors matematikai műveletek"
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "Túlhajtás - CPU"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "Túlhajtás - SA-1 koprocesszor"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "Túlhajtás - SuperFX koprocesszor"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -788,3 +732,115 @@ msgstr ""
 msgctxt "#30191"
 msgid "High"
 msgstr ""
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU - gyors mód"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr ""
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "PPU - sprite limit eltávolítás"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU - nincs VRAM blokkolás"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP - gyors mód"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP - köbös interpoláció"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr ""
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "Méretezés"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "Perspektíva korrekció"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "Felülmintavételezés"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "HD->SD mozaik"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "Túlhajtás - CPU"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "SA-1 koprocesszor"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "SuperFX koprocesszor"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU (Video) - gyors mód"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr ""
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU (Video) - sprite limit eltávolítás"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU (Video) - nincs VRAM blokkolás"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP (Audio) - gyors mód"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP (Audio) - köbös interpoláció"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr ""
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "HD Mode 7 - méretezés"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "HD Mode 7 - perspektíva korrekció"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "HD mode 7 - felülmintavételezés"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "HD Mode 7 - HD->SD mozaik"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "Túlhajtás - CPU"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "Túlhajtás - SA-1 koprocesszor"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "Túlhajtás - SuperFX koprocesszor"

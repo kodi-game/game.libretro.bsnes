@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "ぼかしエミュレーション"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU (ビデオ) - 高速モード"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr "PPU (ビデオ) - インターレース解除"
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (Video) - スプライト制限なし"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU (ビデオ) - VRAM ブロックなし"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP (オーディオ) - 高速モード"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP (オーディオ) - キュービック補間"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr "DSP (オーディオ) - エコーシャドウ RAM"
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "HD モード 7 - 倍率"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "HD モード 7 - 視点補正"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "HD モード 7 - スーパーサンプリング"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "HD モード 7 - HD->SD モザイク"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "内部先行実行"
@@ -104,18 +60,6 @@ msgstr "エントロピー (ランダム化)"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr "CPU 高速計算"
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "オーバークロック - CPU"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "オーバークロック - SA-1 コプロセッサ"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "オーバークロック - SuperFX コプロセッサ"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -788,3 +732,115 @@ msgstr ""
 msgctxt "#30191"
 msgid "High"
 msgstr ""
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU - 高速モード"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr "PPU - インターレース解除"
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "PPU - スプライト制限なし"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU - VRAM ブロックなし"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP - 高速モード"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP - キュービック補間"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr "DSP - エコーシャドウ RAM"
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "倍率"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "視点補正"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "スーパーサンプリング"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "HD->SD モザイク"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "オーバークロック - CPU"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "SA-1 コプロセッサ"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "SuperFX コプロセッサ"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU (ビデオ) - 高速モード"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr "PPU (ビデオ) - インターレース解除"
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU (Video) - スプライト制限なし"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU (ビデオ) - VRAM ブロックなし"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP (オーディオ) - 高速モード"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP (オーディオ) - キュービック補間"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr "DSP (オーディオ) - エコーシャドウ RAM"
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "HD モード 7 - 倍率"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "HD モード 7 - 視点補正"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "HD モード 7 - スーパーサンプリング"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "HD モード 7 - HD->SD モザイク"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "オーバークロック - CPU"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "オーバークロック - SA-1 コプロセッサ"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "オーバークロック - SuperFX コプロセッサ"

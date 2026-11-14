@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "Emulace Rozostření"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU (Video) - Rychlý Režim"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr "PPU (Video) - Odstranění Prokladu"
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (Video) - Žádný Limit Spritu"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU (Video) - Bez Blokování VRAM"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP (Zvuk) - Rychlý Režim"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP (Zvuk) - Kubická Interpolace"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr "DSP (Zvuk) - Zdvojení p. RAM pro Ozvěny"
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "Režim HD 7 - Škálování"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "Režim HD 7 - Perspektivní Korekce"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "HD Mode 7 - supersampling"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "HD Mód 7 - HD->SD Mozaika"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "Vnitřní Předběžné Spuštění"
@@ -104,18 +60,6 @@ msgstr "Entropie (náhodna volba)"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr "Rychlé Výpočty CPU"
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "Přetaktování - CPU"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "Přetaktování - Koprocesoru SA-1"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "Přetaktování - Koprocesoru SuperFX"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -788,3 +732,115 @@ msgstr "Nízká"
 msgctxt "#30191"
 msgid "High"
 msgstr "Vysoká"
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU - Rychlý Režim"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr "PPU - Odstranění Prokladu"
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "PPU - Žádný Limit Spritu"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU - Bez blokování VRAM"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP - Rychlý Režim"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP - Kubická Interpolace"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr "DSP - Zdvojení p. RAM pro Ozvěny"
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "Škála"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "Perspektivní Korekce"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "Supervzorkování"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "HD->SD Mozaika"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "Přetaktování - CPU"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "Koprocesor SA-1"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "Koprocesor SuperFX"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU (Video) - Rychlý Režim"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr "PPU (Video) - Odstranění Prokladu"
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU (Video) - Žádný Limit Spritu"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU (Video) - Bez Blokování VRAM"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP (Zvuk) - Rychlý Režim"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP (Zvuk) - Kubická Interpolace"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr "DSP (Zvuk) - Zdvojení p. RAM pro Ozvěny"
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "Režim HD 7 - Škálování"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "Režim HD 7 - Perspektivní Korekce"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "HD Mode 7 - supersampling"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "HD Mód 7 - HD->SD Mozaika"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "Přetaktování - CPU"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "Přetaktování - Koprocesoru SA-1"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "Přetaktování - Koprocesoru SuperFX"

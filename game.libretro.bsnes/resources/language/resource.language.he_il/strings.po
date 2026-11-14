@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr ""
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr ""
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr ""
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr ""
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr ""
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr ""
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr ""
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr ""
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr ""
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr ""
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr ""
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr ""
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr ""
@@ -103,18 +59,6 @@ msgstr ""
 
 msgctxt "#30020"
 msgid "CPU Fast Math"
-msgstr ""
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr ""
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr ""
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
 msgstr ""
 
 msgctxt "#30024"
@@ -788,3 +732,115 @@ msgstr ""
 msgctxt "#30191"
 msgid "High"
 msgstr ""
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr ""
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr ""
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr ""
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr ""
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr ""
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr ""
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr ""
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr ""
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr ""
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr ""
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr ""
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr ""
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr ""
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr ""
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr ""
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr ""
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr ""
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr ""
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr ""
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr ""
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr ""
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr ""
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr ""
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr ""
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr ""
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr ""
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr ""
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr ""

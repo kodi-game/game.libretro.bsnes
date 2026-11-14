@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "Емуляція розмиття"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU (відео) - Швидкий режим"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr "PPU (відео) - Deinterlace"
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (Відео) - Без обмежень спрайтів"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU (Відео) - Без блоків відеопам'яті"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP (аудіо) - Швидкий режим"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP (аудіо) - Кубічна інтерполяція"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr "DSP (аудіо) - заокруглення тіней Echo"
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "HD режим 7 - Масштаб"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "HD режим 7 - перспективна кореляція"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "HD режим 7 - Супервибірка"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "HD режим 7 - HD->SD Mosaic"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "Внутрішні рухомі рухи"
@@ -104,18 +60,6 @@ msgstr "Ентропія (випадково)"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr ""
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "Розкриття - ЦП"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "Перехід - SA-1 копресор"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "Перемикання - SuperFX коповтор"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -788,3 +732,115 @@ msgstr ""
 msgctxt "#30191"
 msgid "High"
 msgstr ""
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU (відео) - Швидкий режим"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr "PPU (відео) - Deinterlace"
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "PPU - Без обмежень спрайтів"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU - Без блокування VRAM"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP (аудіо) - Швидкий режим"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP - Кубічна інтерполяція"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr "DSP - оперативна пам'ять звуку Echo"
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "Масштаб"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "Перспектива корекції"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "Суперсемплінг"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "HD режим 7 - HD->SD Mosaic"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "Розкриття - ЦП"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "Са-1 Копрестор"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "SuperFX Співпроцесор"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU (відео) - Швидкий режим"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr "PPU (відео) - Deinterlace"
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU (Відео) - Без обмежень спрайтів"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU (Відео) - Без блоків відеопам'яті"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP (аудіо) - Швидкий режим"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP (аудіо) - Кубічна інтерполяція"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr "DSP (аудіо) - заокруглення тіней Echo"
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "HD режим 7 - Масштаб"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "HD режим 7 - перспективна кореляція"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "HD режим 7 - Супервибірка"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "HD режим 7 - HD->SD Mosaic"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "Розкриття - ЦП"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "Перехід - SA-1 копресор"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "Перемикання - SuperFX коповтор"

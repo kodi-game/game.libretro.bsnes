@@ -125,7 +125,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_ppu_fast" type="string" label="30004" help="30078">
+				<setting id="bsnes_ppu_fast" type="string" label="30192" help="30078">
 					<level>0</level>
 					<default>ON</default>
 					<constraints>
@@ -136,7 +136,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_ppu_deinterlace" type="string" label="30005" help="30079">
+				<setting id="bsnes_ppu_deinterlace" type="string" label="30193" help="30079">
 					<level>0</level>
 					<default>ON</default>
 					<constraints>
@@ -147,7 +147,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_ppu_no_sprite_limit" type="string" label="30006" help="30080">
+				<setting id="bsnes_ppu_no_sprite_limit" type="string" label="30194" help="30080">
 					<level>0</level>
 					<default>OFF</default>
 					<constraints>
@@ -158,7 +158,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_ppu_no_vram_blocking" type="string" label="30007" help="30081">
+				<setting id="bsnes_ppu_no_vram_blocking" type="string" label="30195" help="30081">
 					<level>0</level>
 					<default>OFF</default>
 					<constraints>
@@ -173,7 +173,7 @@
 		</category>
 		<category id="audio" label="30082" help="30083">
 			<group id="1">
-				<setting id="bsnes_dsp_fast" type="string" label="30008" help="30084">
+				<setting id="bsnes_dsp_fast" type="string" label="30196" help="30084">
 					<level>0</level>
 					<default>ON</default>
 					<constraints>
@@ -184,7 +184,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_dsp_cubic" type="string" label="30009" help="30085">
+				<setting id="bsnes_dsp_cubic" type="string" label="30197" help="30085">
 					<level>0</level>
 					<default>OFF</default>
 					<constraints>
@@ -195,7 +195,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_dsp_echo_shadow" type="string" label="30010" help="30086">
+				<setting id="bsnes_dsp_echo_shadow" type="string" label="30198" help="30086">
 					<level>0</level>
 					<default>OFF</default>
 					<constraints>
@@ -210,7 +210,7 @@
 		</category>
 		<category id="mode7" label="30087" help="30088">
 			<group id="1">
-				<setting id="bsnes_mode7_scale" type="string" label="30011" help="30089">
+				<setting id="bsnes_mode7_scale" type="string" label="30199" help="30089">
 					<level>0</level>
 					<default>1x</default>
 					<constraints>
@@ -227,7 +227,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_mode7_perspective" type="string" label="30012" help="30098">
+				<setting id="bsnes_mode7_perspective" type="string" label="30200" help="30098">
 					<level>0</level>
 					<default>ON</default>
 					<constraints>
@@ -238,7 +238,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_mode7_supersample" type="string" label="30013" help="30099">
+				<setting id="bsnes_mode7_supersample" type="string" label="30201" help="30099">
 					<level>0</level>
 					<default>OFF</default>
 					<constraints>
@@ -249,7 +249,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_mode7_mosaic" type="string" label="30014" help="30100">
+				<setting id="bsnes_mode7_mosaic" type="string" label="30202" help="30100">
 					<level>0</level>
 					<default>ON</default>
 					<constraints>
@@ -338,7 +338,7 @@
 		</category>
 		<category id="overclock" label="30113" help="30114">
 			<group id="1">
-				<setting id="bsnes_cpu_overclock" type="string" label="30021" help="30115">
+				<setting id="bsnes_cpu_overclock" type="string" label="30203" help="30115">
 					<level>0</level>
 					<default>100</default>
 					<constraints>
@@ -387,7 +387,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_cpu_sa1_overclock" type="string" label="30022" help="30136">
+				<setting id="bsnes_cpu_sa1_overclock" type="string" label="30204" help="30136">
 					<level>0</level>
 					<default>100</default>
 					<constraints>
@@ -436,7 +436,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="bsnes_cpu_sfx_overclock" type="string" label="30023" help="30137">
+				<setting id="bsnes_cpu_sfx_overclock" type="string" label="30205" help="30137">
 					<level>0</level>
 					<default>100</default>
 					<constraints>

@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "Emulação de desfoque"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU (vídeo) — Modo rápido"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr "PPU (vídeo) — Desentrelaçamento"
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (vídeo) — Sem limite de sprites"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU (vídeo) — Sem bloqueio de VRAM"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP (áudio) — Modo rápido"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP (áudio) — Interpolação cúbica"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr "DSP (áudio) — Sombra da RAM ecoada"
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "Mode 7 HD — Escala"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "Mode 7 HD — Correção de perspectiva"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "Mode 7 HD — Superamostragem"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "Mode 7 HD — Mosaico (HD → SD)"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "Execução antecipada interna"
@@ -104,18 +60,6 @@ msgstr "Entropia (aleatoriedade)"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr "Acelerar matemática da CPU"
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "Overclock (CPU)"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "Overclock (coprocessador SA-1)"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "Overclock (coprocessador SuperFX)"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -800,6 +744,118 @@ msgstr ""
 msgctxt "#30191"
 msgid "High"
 msgstr ""
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU — Modo rápido"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr "PPU — Desentrelaçamento"
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "PPU — Sem limite de sprites"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU — Sem bloqueio de VRAM"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP — Modo rápido"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP — Interpolação cúbica"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr "DSP — Sombra da RAM ecoada"
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "Escala"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "Correção de perspectiva"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "Superamostragem"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "Mosaico (HD → SD)"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "Overclock (CPU)"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "Coprocessador SA-1"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "Coprocessador Super FX"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU (vídeo) — Modo rápido"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr "PPU (vídeo) — Desentrelaçamento"
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU (vídeo) — Sem limite de sprites"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU (vídeo) — Sem bloqueio de VRAM"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP (áudio) — Modo rápido"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP (áudio) — Interpolação cúbica"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr "DSP (áudio) — Sombra da RAM ecoada"
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "Mode 7 HD — Escala"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "Mode 7 HD — Correção de perspectiva"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "Mode 7 HD — Superamostragem"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "Mode 7 HD — Mosaico (HD → SD)"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "Overclock (CPU)"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "Overclock (coprocessador SA-1)"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "Overclock (coprocessador SuperFX)"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"

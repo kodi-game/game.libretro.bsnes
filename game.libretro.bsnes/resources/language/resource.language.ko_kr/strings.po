@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "블러 에뮬레이션"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU (비디오) - 빠르게"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr "PPU (비디오) - 디인터레이스"
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (비디오) - 스프라이트 제한 해제"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU (비디오) - VRAM 블로킹 없애기"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP (오디오) - 빠르게"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP (오디오) - 입방형 보간"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr "DSP (오디오) - 에코 섀도 RAM"
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "HD Mode 7 - 배수"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "HD Mode 7 - 원근 교정"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "HD Mode 7 - 슈퍼샘플링"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "HD Mode 7 - HD->SD 모자이크"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "자체 미리 실행"
@@ -104,18 +60,6 @@ msgstr "엔트로피 (난수화)"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr "CPU 빠른 수연산"
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "오버클러킹 - CPU"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "오버클러킹 - SA-1 보조연산장치"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "오버클러킹 - SuperFX 보조연산장치"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -788,6 +732,118 @@ msgstr ""
 msgctxt "#30191"
 msgid "High"
 msgstr ""
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU - 빠르게"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr "PPU - 디인터레이스"
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "PPU - 스프라이트 제한 해제"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU - VRAM 블로킹 없애기"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP - 빠르게"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP - 입방형 보간"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr "DSP - 에코 섀도 RAM"
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "크기"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "원근 교정"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "슈퍼샘플링"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "HD->SD 모자이크"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "오버클러킹 - CPU"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "SA-1 보조연산장치"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "SuperFX 보조연산장치"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU (비디오) - 빠르게"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr "PPU (비디오) - 디인터레이스"
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU (비디오) - 스프라이트 제한 해제"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU (비디오) - VRAM 블로킹 없애기"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP (오디오) - 빠르게"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP (오디오) - 입방형 보간"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr "DSP (오디오) - 에코 섀도 RAM"
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "HD Mode 7 - 배수"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "HD Mode 7 - 원근 교정"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "HD Mode 7 - 슈퍼샘플링"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "HD Mode 7 - HD->SD 모자이크"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "오버클러킹 - CPU"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "오버클러킹 - SA-1 보조연산장치"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "오버클러킹 - SuperFX 보조연산장치"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"

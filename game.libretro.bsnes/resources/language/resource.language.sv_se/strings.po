@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "Oskarp emulering"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU (Video) - Snabbt läge"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr "PPU (Video) - Deinterlace"
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (Video) - Ingen blockfigursgräns"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU (Video) - Ingen VRAM-blockering"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP (ljud) - Snabbt läge"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP (Ljud) - Kubisk interpolation"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr "DSP (Ljud) - Echo Shadow RAM"
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "HD Mode 7 - Skala"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "HD Mode 7 - Perspektivkorrigering"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "HD Mode 7 - Supersampling"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "HD Mode 7 - HD->SD-mosaik"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "Intern Run-Ahead"
@@ -104,18 +60,6 @@ msgstr "Entropi (slumpmässighet)"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr "CPU snabb matte"
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "Överklockning - CPU"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "Överklockning - SA-1-co-processor"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "Överklockning - SuperFX-co-processor"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -275,7 +219,7 @@ msgstr "90 %"
 
 msgctxt "#30063"
 msgid "100% (Default)"
-msgstr "100 % (standard)"
+msgstr "100% (Standard)"
 
 msgctxt "#30064"
 msgid "Adjust Saturation"
@@ -331,7 +275,7 @@ msgstr "100 %"
 
 msgctxt "#30077"
 msgid "150% (Default)"
-msgstr "150 % (standard)"
+msgstr "150% (standard)"
 
 msgctxt "#30078"
 msgid "Enable faster emulation of the PPU at the cost of a minor reduction of accuracy. It is recommended to leave this on. NOTE: this must be enabled for the 'Deinterlace', 'No Sprite Limit' and the 'HD Mode 7' options to work."
@@ -483,7 +427,7 @@ msgstr "Ändra hastigheten på den emulerade hårdvaran."
 
 msgctxt "#30115"
 msgid "Overclock or downclock the CPU. Setting this value above 100% may reduce loading times and remove slowdown. Use with caution as it may also cause some games to crash or exhibit other issues."
-msgstr "Överklocka eller nedklocka processorn. Om du ställer in värdet över 100 % kan inläsningstiderna minska och avmattningar försvinna. Var försiktig eftersom vissa spel kan krascha eller uppvisa andra problem."
+msgstr "Överklockning eller nerklockning av CPUn. Inställning av värdet över 100% kan minska inläsningstider och ta bort långsamheter. Använd med försiktighet eftersom det kan orsaka att spel kraschar eller upplever andra problem."
 
 msgctxt "#30116"
 msgid "210%"
@@ -571,7 +515,7 @@ msgstr "Överklocka eller nedklocka Super Accelerator 1 (SA-1)-chipet. Om du st�
 
 msgctxt "#30137"
 msgid "Overclock or downclock the SuperFX coprocessor. Setting this value above 100% may improve performance in games that support the SuperFX. Use with caution, as it may also cause some games to crash or exhibit other issues."
-msgstr "Överklocka eller nedklocka SuperFX-samprocessorn. Om du ställer in värdet över 100 % kan prestandan förbättras i spel som stöder SuperFX. Var försiktig eftersom vissa spel kan krascha eller uppvisa andra problem."
+msgstr "Överklocka eller nedklocka SuperFX coprocessor. Om du ställer in det här värdet på över 100% kan det förbättra prestandan i spel som stöder SuperFX. Använd det med försiktighet, eftersom det också kan leda till att vissa spel kraschar eller uppvisar andra problem."
 
 msgctxt "#30138"
 msgid "410%"
@@ -788,6 +732,118 @@ msgstr "Låg"
 msgctxt "#30191"
 msgid "High"
 msgstr "Hög"
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU - Snabbt läge"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr ""
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "PPU - Ingen blockfigursgräns"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU - Ingen VRAM-blockering"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP - Snabbt läge"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP - Kubisk interpolation"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr "DSP (Ljud) - Echo Shadow RAM"
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "Skala"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "Perspektivkorrigering"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "Supersampling"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "HD->SD-mosaik"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "Överklockning - CPU"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "SA-1-co-processor"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "SuperFX-co-processor"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU (Video) - Snabbt läge"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr "PPU (Video) - Deinterlace"
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU (Video) - Ingen blockfigursgräns"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU (Video) - Ingen VRAM-blockering"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP (ljud) - Snabbt läge"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP (Ljud) - Kubisk interpolation"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr "DSP (Ljud) - Echo Shadow RAM"
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "HD Mode 7 - Skala"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "HD Mode 7 - Perspektivkorrigering"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "HD Mode 7 - Supersampling"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "HD Mode 7 - HD->SD-mosaik"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "Överklockning - CPU"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "Överklockning - SA-1-co-processor"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "Överklockning - SuperFX-co-processor"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"

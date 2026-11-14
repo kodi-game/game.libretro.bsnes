@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "模糊模拟"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU（视频） - 快速模式"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr "PPU（视频）- 去隔行"
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU（视频）- 无精灵限制"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU（视频）- 无 VRAM 阻塞"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP（音频）- 快速模式"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP（音频）- 三次插值"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr "DSP（音频）- 回声影子 RAM"
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "HD 模式 7 - 缩放"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "高清模式 7 - 透视校正"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "高清模式 7 - 超采样"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "高清模式 7 - HD->SD 马赛克"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "内部预运行"
@@ -104,18 +60,6 @@ msgstr "熵（随机化）"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr "CPU 快速数学"
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "超频 - CPU"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "超频 - SA-1 协处理器"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "超频 - SuperFX 协处理器"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -788,6 +732,118 @@ msgstr ""
 msgctxt "#30191"
 msgid "High"
 msgstr ""
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU - 快速模式"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr "PPU - 去隔行"
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "PPU - 无精灵限制"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU - 无 VRAM 阻塞"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP - 快速模式"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP - 三次插值"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr "DSP - 回声影子 RAM"
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "缩放"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "透视修正"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "超采样"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "HD->SD 马赛克"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "超频 - CPU"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "SA-1 协处理器"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "SuperFX 协处理器"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU（视频） - 快速模式"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr "PPU（视频）- 去隔行"
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU（视频）- 无精灵限制"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU（视频）- 无 VRAM 阻塞"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP（音频）- 快速模式"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP（音频）- 三次插值"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr "DSP（音频）- 回声影子 RAM"
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "HD 模式 7 - 缩放"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "高清模式 7 - 透视校正"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "高清模式 7 - 超采样"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "高清模式 7 - HD->SD 马赛克"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "超频 - CPU"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "超频 - SA-1 协处理器"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "超频 - SuperFX 协处理器"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"

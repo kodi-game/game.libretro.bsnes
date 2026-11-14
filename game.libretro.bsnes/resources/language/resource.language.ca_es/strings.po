@@ -37,50 +37,6 @@ msgctxt "#30003"
 msgid "Blur Emulation"
 msgstr "Emular el difuminat"
 
-msgctxt "#30004"
-msgid "PPU (Video) - Fast Mode"
-msgstr "PPU (Vídeo) - Mode ràpid"
-
-msgctxt "#30005"
-msgid "PPU (Video) - Deinterlace"
-msgstr "PPU (Vídeo) - Desentrellaçament"
-
-msgctxt "#30006"
-msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (Vídeo) - Sense límit de fotogrames"
-
-msgctxt "#30007"
-msgid "PPU (Video) - No VRAM Blocking"
-msgstr "PPU (Vídeo) - Eliminar bloqueig de VRAM"
-
-msgctxt "#30008"
-msgid "DSP (Audio) - Fast Mode"
-msgstr "DSP (Àudio) - Mode ràpid"
-
-msgctxt "#30009"
-msgid "DSP (Audio) - Cubic Interpolation"
-msgstr "DSP (Àudio) - Interpolació cúbica"
-
-msgctxt "#30010"
-msgid "DSP (Audio) - Echo Shadow RAM"
-msgstr "DSP (Àudio) - Duplicació de RAM per ecos"
-
-msgctxt "#30011"
-msgid "HD Mode 7 - Scale"
-msgstr "Mode 7 HD - Escala"
-
-msgctxt "#30012"
-msgid "HD Mode 7 - Perspective Correction"
-msgstr "Mode HD 7 - Correcció de la perspectiva"
-
-msgctxt "#30013"
-msgid "HD Mode 7 - Supersampling"
-msgstr "Mode HD 7 - Sobremostreig"
-
-msgctxt "#30014"
-msgid "HD Mode 7 - HD->SD Mosaic"
-msgstr "Mode HD 7 - HD -> Mosaic SD"
-
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
 msgstr "Reducció predictiva de la latència interna"
@@ -104,18 +60,6 @@ msgstr "Entropía (aleatori)"
 msgctxt "#30020"
 msgid "CPU Fast Math"
 msgstr "Acceleració càlculs matemàtics a la CPU"
-
-msgctxt "#30021"
-msgid "Overclocking - CPU"
-msgstr "Augmentar velocitat de la CPU"
-
-msgctxt "#30022"
-msgid "Overclocking - SA-1 Coprocessor"
-msgstr "Augmentar velocitat - Coprocessador SA-1"
-
-msgctxt "#30023"
-msgid "Overclocking - SuperFX Coprocessor"
-msgstr "Augmentar velocitat - Coprocessador SuperFX"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -788,3 +732,115 @@ msgstr ""
 msgctxt "#30191"
 msgid "High"
 msgstr ""
+
+msgctxt "#30192"
+msgid "PPU - Fast Mode"
+msgstr "PPU - Mode ràpid"
+
+msgctxt "#30193"
+msgid "PPU - Deinterlace"
+msgstr "Desentrellaçament PPU"
+
+msgctxt "#30194"
+msgid "PPU - No Sprite Limit"
+msgstr "Sense límit de fotogrames - PPU"
+
+msgctxt "#30195"
+msgid "PPU - No VRAM Blocking"
+msgstr "PPU - Eliminar el bloqueig de VRAM"
+
+msgctxt "#30196"
+msgid "DSP - Fast Mode"
+msgstr "DSP - Mode ràpid"
+
+msgctxt "#30197"
+msgid "DSP - Cubic Interpolation"
+msgstr "DSP - Interpolació cúbica"
+
+msgctxt "#30198"
+msgid "DSP - Echo Shadow RAM"
+msgstr "DSP - Duplicació de memòria RAM per eco"
+
+msgctxt "#30199"
+msgid "Scale"
+msgstr "Escala"
+
+msgctxt "#30200"
+msgid "Perspective Correction"
+msgstr "Correcció de perspectiva"
+
+msgctxt "#30201"
+msgid "Supersampling"
+msgstr "Sobre mostreig"
+
+msgctxt "#30202"
+msgid "HD->SD Mosaic"
+msgstr "HD -> Mosaic SD"
+
+msgctxt "#30203"
+msgid "CPU"
+msgstr "CPU760%"
+
+msgctxt "#30204"
+msgid "SA-1 Coprocessor"
+msgstr "Coprocessador SA-1"
+
+msgctxt "#30205"
+msgid "SuperFX Coprocessor"
+msgstr "Coprocessador SuperFX"
+
+#~ msgctxt "#30004"
+#~ msgid "PPU (Video) - Fast Mode"
+#~ msgstr "PPU (Vídeo) - Mode ràpid"
+
+#~ msgctxt "#30005"
+#~ msgid "PPU (Video) - Deinterlace"
+#~ msgstr "PPU (Vídeo) - Desentrellaçament"
+
+#~ msgctxt "#30006"
+#~ msgid "PPU (Video) - No Sprite Limit"
+#~ msgstr "PPU (Vídeo) - Sense límit de fotogrames"
+
+#~ msgctxt "#30007"
+#~ msgid "PPU (Video) - No VRAM Blocking"
+#~ msgstr "PPU (Vídeo) - Eliminar bloqueig de VRAM"
+
+#~ msgctxt "#30008"
+#~ msgid "DSP (Audio) - Fast Mode"
+#~ msgstr "DSP (Àudio) - Mode ràpid"
+
+#~ msgctxt "#30009"
+#~ msgid "DSP (Audio) - Cubic Interpolation"
+#~ msgstr "DSP (Àudio) - Interpolació cúbica"
+
+#~ msgctxt "#30010"
+#~ msgid "DSP (Audio) - Echo Shadow RAM"
+#~ msgstr "DSP (Àudio) - Duplicació de RAM per ecos"
+
+#~ msgctxt "#30011"
+#~ msgid "HD Mode 7 - Scale"
+#~ msgstr "Mode 7 HD - Escala"
+
+#~ msgctxt "#30012"
+#~ msgid "HD Mode 7 - Perspective Correction"
+#~ msgstr "Mode HD 7 - Correcció de la perspectiva"
+
+#~ msgctxt "#30013"
+#~ msgid "HD Mode 7 - Supersampling"
+#~ msgstr "Mode HD 7 - Sobremostreig"
+
+#~ msgctxt "#30014"
+#~ msgid "HD Mode 7 - HD->SD Mosaic"
+#~ msgstr "Mode HD 7 - HD -> Mosaic SD"
+
+#~ msgctxt "#30021"
+#~ msgid "Overclocking - CPU"
+#~ msgstr "Augmentar velocitat de la CPU"
+
+#~ msgctxt "#30022"
+#~ msgid "Overclocking - SA-1 Coprocessor"
+#~ msgstr "Augmentar velocitat - Coprocessador SA-1"
+
+#~ msgctxt "#30023"
+#~ msgid "Overclocking - SuperFX Coprocessor"
+#~ msgstr "Augmentar velocitat - Coprocessador SuperFX"
