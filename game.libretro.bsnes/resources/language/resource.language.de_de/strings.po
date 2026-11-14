@@ -789,14 +789,6 @@ msgctxt "#30205"
 msgid "SuperFX Coprocessor"
 msgstr "SuperFX-Koprozessor"
 
-#~ msgctxt "#30004"
-#~ msgid "PPU (Video) - Fast Mode"
-#~ msgstr ""
-
-#~ msgctxt "#30005"
-#~ msgid "PPU (Video) - Deinterlace"
-#~ msgstr ""
-
 #~ msgctxt "#30006"
 #~ msgid "PPU (Video) - No Sprite Limit"
 #~ msgstr "PPU (Video) - Ohne Sprite-Begrenzung"
@@ -824,10 +816,6 @@ msgstr "SuperFX-Koprozessor"
 #~ msgctxt "#30012"
 #~ msgid "HD Mode 7 - Perspective Correction"
 #~ msgstr "HD Modus 7 - Perspektivkorrektur"
-
-#~ msgctxt "#30013"
-#~ msgid "HD Mode 7 - Supersampling"
-#~ msgstr ""
 
 #~ msgctxt "#30014"
 #~ msgid "HD Mode 7 - HD->SD Mosaic"

@@ -793,10 +793,6 @@ msgstr "SuperFX koprocesszor"
 #~ msgid "PPU (Video) - Fast Mode"
 #~ msgstr "PPU (Video) - gyors mód"
 
-#~ msgctxt "#30005"
-#~ msgid "PPU (Video) - Deinterlace"
-#~ msgstr ""
-
 #~ msgctxt "#30006"
 #~ msgid "PPU (Video) - No Sprite Limit"
 #~ msgstr "PPU (Video) - sprite limit eltávolítás"
@@ -812,10 +808,6 @@ msgstr "SuperFX koprocesszor"
 #~ msgctxt "#30009"
 #~ msgid "DSP (Audio) - Cubic Interpolation"
 #~ msgstr "DSP (Audio) - köbös interpoláció"
-
-#~ msgctxt "#30010"
-#~ msgid "DSP (Audio) - Echo Shadow RAM"
-#~ msgstr ""
 
 #~ msgctxt "#30011"
 #~ msgid "HD Mode 7 - Scale"
