@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.bsnes\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-26 22:01i\n"
-"PO-Revision-Date: 2026-08-16 23:16+0000\n"
+"PO-Revision-Date: 2026-12-07 11:11+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-bsnes/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - SNES / SFC (bsnes)"
@@ -31,23 +31,23 @@ msgstr "In amorevole ricordo di Near / Byuu"
 
 msgctxt "#30001"
 msgid "Preferred Aspect Ratio"
-msgstr "Rapporto D'Aspetto (Aspect Ratio)"
+msgstr "Proporzioni preferite"
 
 msgctxt "#30003"
 msgid "Blur Emulation"
-msgstr "Emulazione della Sfocatura"
+msgstr "Emulazione sfocatura"
 
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
-msgstr "Funzione Interna di Run-Ahead"
+msgstr "Run-Ahead interno"
 
 msgctxt "#30016"
 msgid "Coprocessors - Fast Mode"
-msgstr "Coprocessori - Modalità Rapida"
+msgstr "Coprocessori - Modalità rapida"
 
 msgctxt "#30017"
 msgid "Coprocessors - Prefer HLE"
-msgstr "Coprocessori - Preferisci Emulazione ad Alto Livello (HLE)"
+msgstr "Coprocessori - Preferisci HLE"
 
 msgctxt "#30018"
 msgid "Hotfixes"
@@ -55,11 +55,11 @@ msgstr "Hotfix"
 
 msgctxt "#30019"
 msgid "Entropy (randomization)"
-msgstr "Entropia (Randomizzazione)"
+msgstr "Entropia (casualizzazione)"
 
 msgctxt "#30020"
 msgid "CPU Fast Math"
-msgstr "Accelerazione del Calcolo Matematico della CPU"
+msgstr "Matematica rapida CPU"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -75,31 +75,31 @@ msgstr "Emulazione Pistola su Touchscreen"
 
 msgctxt "#30027"
 msgid "Super Scope Reverse Trigger Buttons"
-msgstr "Inverti Pulsanti di Grilletto e Cursore per la Pistola"
+msgstr "Inverti pulsanti grilletto Super Scope"
 
 msgctxt "#30028"
 msgid "Filter"
-msgstr "Filtra"
+msgstr "Filtro"
 
 msgctxt "#30029"
 msgid "Color Adjustment - Luminance"
-msgstr "Regolazione Colore - Luminanza"
+msgstr "Regolazione colore - Luminanza"
 
 msgctxt "#30030"
 msgid "Color Adjustment - Saturation"
-msgstr "Regolazione Colore - Saturazione"
+msgstr "Regolazione colore - Saturazione"
 
 msgctxt "#30031"
 msgid "Color Adjustment - Gamma"
-msgstr "Regolazione Colore - Gamma"
+msgstr "Regolazione colore - Gamma"
 
 msgctxt "#30032"
 msgid "Crop Vertical Overscan"
-msgstr "Ritaglia Overscan Verticale"
+msgstr "Ritaglia overscan verticale"
 
 msgctxt "#30033"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30034"
 msgid "Change video output settings."
@@ -107,15 +107,15 @@ msgstr "Cambia le impostazioni di uscita video."
 
 msgctxt "#30035"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Definisce la proporzione scelta per il rapporto d'aspetto. Questo valore viene applicato correttamente solo se il rapporto d'aspetto nelle Impostazioni Video di RetroArch è configurato su 'Fornito dal Core'."
+msgstr "Scegli le proporzioni preferite del contenuto. Si applica solo quando le proporzioni di RetroArch sono impostate su 'Fornito dal core' nelle impostazioni Video."
 
 msgctxt "#30036"
 msgid "1:1 PAR (Pixel Perfect)"
-msgstr ""
+msgstr "PAR 1:1 (pixel perfetti)"
 
 msgctxt "#30037"
 msgid "4:3 DAR"
-msgstr ""
+msgstr "4:3 DAR"
 
 msgctxt "#30038"
 msgid "Remove N lines from the top and bottom of the screen to simulate the bezel of a television of the SNES era."
@@ -143,11 +143,11 @@ msgstr "Simula la risoluzione orizzontale limitata dei televisori a definizione 
 
 msgctxt "#30044"
 msgid "disabled"
-msgstr ""
+msgstr "disabilitato"
 
 msgctxt "#30045"
 msgid "enabled"
-msgstr ""
+msgstr "abilitato"
 
 msgctxt "#30046"
 msgid "Choose between no filtering and blargg's NTSC filter with options for RF, Composite, S-Video, or RGB"
@@ -155,11 +155,11 @@ msgstr "Scegli tra nessun filtro e il filtro NTSC di blargg con opzioni per RF, 
 
 msgctxt "#30047"
 msgid "None"
-msgstr "Nessuna"
+msgstr "Nessuno"
 
 msgctxt "#30048"
 msgid "NTSC (RF)"
-msgstr ""
+msgstr "NTSC (RF)"
 
 msgctxt "#30049"
 msgid "NTSC (Composite)"
@@ -167,11 +167,11 @@ msgstr "NTSC Composito"
 
 msgctxt "#30050"
 msgid "NTSC (S-Video)"
-msgstr ""
+msgstr "NTSC (S-video)"
 
 msgctxt "#30051"
 msgid "NTSC (RGB)"
-msgstr ""
+msgstr "NTSC (RGB)"
 
 msgctxt "#30052"
 msgid "Adjust Luminance"
@@ -179,43 +179,43 @@ msgstr "Regola Luminanza"
 
 msgctxt "#30053"
 msgid "0%"
-msgstr ""
+msgstr "0%"
 
 msgctxt "#30054"
 msgid "10%"
-msgstr ""
+msgstr "10%"
 
 msgctxt "#30055"
 msgid "20%"
-msgstr ""
+msgstr "20%"
 
 msgctxt "#30056"
 msgid "30%"
-msgstr ""
+msgstr "30%"
 
 msgctxt "#30057"
 msgid "40%"
-msgstr ""
+msgstr "40%"
 
 msgctxt "#30058"
 msgid "50%"
-msgstr ""
+msgstr "50%"
 
 msgctxt "#30059"
 msgid "60%"
-msgstr ""
+msgstr "60%"
 
 msgctxt "#30060"
 msgid "70%"
-msgstr ""
+msgstr "70%"
 
 msgctxt "#30061"
 msgid "80%"
-msgstr ""
+msgstr "80%"
 
 msgctxt "#30062"
 msgid "90%"
-msgstr ""
+msgstr "90%"
 
 msgctxt "#30063"
 msgid "100% (Default)"
@@ -227,43 +227,43 @@ msgstr "Regola Saturazione"
 
 msgctxt "#30065"
 msgid "110%"
-msgstr ""
+msgstr "110%"
 
 msgctxt "#30066"
 msgid "120%"
-msgstr ""
+msgstr "120%"
 
 msgctxt "#30067"
 msgid "130%"
-msgstr ""
+msgstr "130%"
 
 msgctxt "#30068"
 msgid "140%"
-msgstr ""
+msgstr "140%"
 
 msgctxt "#30069"
 msgid "150%"
-msgstr ""
+msgstr "150%"
 
 msgctxt "#30070"
 msgid "160%"
-msgstr ""
+msgstr "160%"
 
 msgctxt "#30071"
 msgid "170%"
-msgstr ""
+msgstr "170%"
 
 msgctxt "#30072"
 msgid "180%"
-msgstr ""
+msgstr "180%"
 
 msgctxt "#30073"
 msgid "190%"
-msgstr ""
+msgstr "190%"
 
 msgctxt "#30074"
 msgid "200%"
-msgstr ""
+msgstr "200%"
 
 msgctxt "#30075"
 msgid "Adjust Gamma"
@@ -271,7 +271,7 @@ msgstr "Regola Gamma"
 
 msgctxt "#30076"
 msgid "100%"
-msgstr ""
+msgstr "100%"
 
 msgctxt "#30077"
 msgid "150% (Default)"
@@ -279,7 +279,7 @@ msgstr "150% (predefinito)"
 
 msgctxt "#30078"
 msgid "Enable faster emulation of the PPU at the cost of a minor reduction of accuracy. It is recommended to leave this on. NOTE: this must be enabled for the 'Deinterlace', 'No Sprite Limit' and the 'HD Mode 7' options to work."
-msgstr "Abilita l'emulazione più veloce della PPU al costo di una minore riduzione di accuratezza. Si consiglia di lasciarla accesa. NOTA: questo deve essere abilitato per le opzioni 'Deinterlace', 'No Sprite Limit' e 'HD Mode 7' per funzionare."
+msgstr "Abilita l'emulazione più veloce della PPU al costo di una minore riduzione di accuratezza. Si consiglia di lasciarla accesa. NOTA: questo deve essere abilitato per le opzioni 'Deinterlace', 'Nessun limite di sprite' e 'Modalità HD 7' per funzionare."
 
 msgctxt "#30079"
 msgid "Deinterlace all games by rendering internally at 480p. Performance penalty is almost non-existent, so it is recommended to leave this on."
@@ -295,7 +295,7 @@ msgstr "Riproduce un bug presente in alcune vecchie versioni di ZSNES e Snes9x, 
 
 msgctxt "#30082"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30083"
 msgid "Change audio output settings."
@@ -327,35 +327,35 @@ msgstr "Permette di incrementare la risoluzione orizzontale e verticale della gr
 
 msgctxt "#30090"
 msgid "240p (1x)"
-msgstr ""
+msgstr "240p (1x)"
 
 msgctxt "#30091"
 msgid "480p (2x)"
-msgstr ""
+msgstr "480p (2x)"
 
 msgctxt "#30092"
 msgid "720p (3x)"
-msgstr ""
+msgstr "720p (3x)"
 
 msgctxt "#30093"
 msgid "960p (4x)"
-msgstr ""
+msgstr "960p (4x)"
 
 msgctxt "#30094"
 msgid "1200p (5x)"
-msgstr ""
+msgstr "1200p (5x)"
 
 msgctxt "#30095"
 msgid "1440p (6x)"
-msgstr ""
+msgstr "1440p (6x)"
 
 msgctxt "#30096"
 msgid "1680p (7x)"
-msgstr ""
+msgstr "1680p (7x)"
 
 msgctxt "#30097"
 msgid "1920p (8x)"
-msgstr ""
+msgstr "1920p (8x)"
 
 msgctxt "#30098"
 msgid "Correct the perspective of the Mode 7 graphics used in certain games by working around some limitations of the integer math used by the SNES."
@@ -383,7 +383,7 @@ msgstr "Anticipa l'emulazione del sistema e riavvolge la riproduzione per ridurr
 
 msgctxt "#30104"
 msgid "1 frame"
-msgstr ""
+msgstr "1 fotogramma"
 
 msgctxt "#30105"
 msgid "2 frames"
@@ -419,7 +419,7 @@ msgstr "Le operazioni di moltiplicazione e divisione impongono un certo tempo di
 
 msgctxt "#30113"
 msgid "Over-/Downclocking"
-msgstr ""
+msgstr "Overclock/underclock"
 
 msgctxt "#30114"
 msgid "Change the speed of the emulated hardware."
@@ -431,83 +431,83 @@ msgstr "Applica un overclock o downclock alla CPU. Impostare questo valore oltre
 
 msgctxt "#30116"
 msgid "210%"
-msgstr ""
+msgstr "210%"
 
 msgctxt "#30117"
 msgid "220%"
-msgstr ""
+msgstr "220%"
 
 msgctxt "#30118"
 msgid "230%"
-msgstr ""
+msgstr "230%"
 
 msgctxt "#30119"
 msgid "240%"
-msgstr ""
+msgstr "240%"
 
 msgctxt "#30120"
 msgid "250%"
-msgstr ""
+msgstr "250%"
 
 msgctxt "#30121"
 msgid "260%"
-msgstr ""
+msgstr "260%"
 
 msgctxt "#30122"
 msgid "270%"
-msgstr ""
+msgstr "270%"
 
 msgctxt "#30123"
 msgid "280%"
-msgstr ""
+msgstr "280%"
 
 msgctxt "#30124"
 msgid "290%"
-msgstr ""
+msgstr "290%"
 
 msgctxt "#30125"
 msgid "300%"
-msgstr ""
+msgstr "300%"
 
 msgctxt "#30126"
 msgid "310%"
-msgstr ""
+msgstr "310%"
 
 msgctxt "#30127"
 msgid "320%"
-msgstr ""
+msgstr "320%"
 
 msgctxt "#30128"
 msgid "330%"
-msgstr ""
+msgstr "330%"
 
 msgctxt "#30129"
 msgid "340%"
-msgstr ""
+msgstr "340%"
 
 msgctxt "#30130"
 msgid "350%"
-msgstr ""
+msgstr "350%"
 
 msgctxt "#30131"
 msgid "360%"
-msgstr ""
+msgstr "360%"
 
 msgctxt "#30132"
 msgid "370%"
-msgstr ""
+msgstr "370%"
 
 msgctxt "#30133"
 msgid "380%"
-msgstr ""
+msgstr "380%"
 
 msgctxt "#30134"
 msgid "390%"
-msgstr ""
+msgstr "390%"
 
 msgctxt "#30135"
 msgid "400%"
-msgstr ""
+msgstr "400%"
 
 msgctxt "#30136"
 msgid "Overclock or downclock the Super Accelerator 1 (SA-1) chip. Setting this value above 100% may improve performance in games that support the SA-1 chip. Use with caution, as it may also cause some games to crash or exhibit other issues."
@@ -519,167 +519,167 @@ msgstr "Applica un overclock o downclock al coprocessore SuperFX. Impostare ques
 
 msgctxt "#30138"
 msgid "410%"
-msgstr ""
+msgstr "410%"
 
 msgctxt "#30139"
 msgid "420%"
-msgstr ""
+msgstr "420%"
 
 msgctxt "#30140"
 msgid "430%"
-msgstr ""
+msgstr "430%"
 
 msgctxt "#30141"
 msgid "440%"
-msgstr ""
+msgstr "440%"
 
 msgctxt "#30142"
 msgid "450%"
-msgstr ""
+msgstr "450%"
 
 msgctxt "#30143"
 msgid "460%"
-msgstr ""
+msgstr "460%"
 
 msgctxt "#30144"
 msgid "470%"
-msgstr ""
+msgstr "470%"
 
 msgctxt "#30145"
 msgid "480%"
-msgstr ""
+msgstr "480%"
 
 msgctxt "#30146"
 msgid "490%"
-msgstr ""
+msgstr "490%"
 
 msgctxt "#30147"
 msgid "500%"
-msgstr ""
+msgstr "500%"
 
 msgctxt "#30148"
 msgid "510%"
-msgstr ""
+msgstr "510%"
 
 msgctxt "#30149"
 msgid "520%"
-msgstr ""
+msgstr "520%"
 
 msgctxt "#30150"
 msgid "530%"
-msgstr ""
+msgstr "530%"
 
 msgctxt "#30151"
 msgid "540%"
-msgstr ""
+msgstr "540%"
 
 msgctxt "#30152"
 msgid "550%"
-msgstr ""
+msgstr "550%"
 
 msgctxt "#30153"
 msgid "560%"
-msgstr ""
+msgstr "560%"
 
 msgctxt "#30154"
 msgid "570%"
-msgstr ""
+msgstr "570%"
 
 msgctxt "#30155"
 msgid "580%"
-msgstr ""
+msgstr "580%"
 
 msgctxt "#30156"
 msgid "590%"
-msgstr ""
+msgstr "590%"
 
 msgctxt "#30157"
 msgid "600%"
-msgstr ""
+msgstr "600%"
 
 msgctxt "#30158"
 msgid "610%"
-msgstr ""
+msgstr "610%"
 
 msgctxt "#30159"
 msgid "620%"
-msgstr ""
+msgstr "620%"
 
 msgctxt "#30160"
 msgid "630%"
-msgstr ""
+msgstr "630%"
 
 msgctxt "#30161"
 msgid "640%"
-msgstr ""
+msgstr "640%"
 
 msgctxt "#30162"
 msgid "650%"
-msgstr ""
+msgstr "650%"
 
 msgctxt "#30163"
 msgid "660%"
-msgstr ""
+msgstr "660%"
 
 msgctxt "#30164"
 msgid "670%"
-msgstr ""
+msgstr "670%"
 
 msgctxt "#30165"
 msgid "680%"
-msgstr ""
+msgstr "680%"
 
 msgctxt "#30166"
 msgid "690%"
-msgstr ""
+msgstr "690%"
 
 msgctxt "#30167"
 msgid "700%"
-msgstr ""
+msgstr "700%"
 
 msgctxt "#30168"
 msgid "710%"
-msgstr ""
+msgstr "710%"
 
 msgctxt "#30169"
 msgid "720%"
-msgstr ""
+msgstr "720%"
 
 msgctxt "#30170"
 msgid "730%"
-msgstr ""
+msgstr "730%"
 
 msgctxt "#30171"
 msgid "740%"
-msgstr ""
+msgstr "740%"
 
 msgctxt "#30172"
 msgid "750%"
-msgstr ""
+msgstr "750%"
 
 msgctxt "#30173"
 msgid "760%"
-msgstr ""
+msgstr "760%"
 
 msgctxt "#30174"
 msgid "770%"
-msgstr ""
+msgstr "770%"
 
 msgctxt "#30175"
 msgid "780%"
-msgstr ""
+msgstr "780%"
 
 msgctxt "#30176"
 msgid "790%"
-msgstr ""
+msgstr "790%"
 
 msgctxt "#30177"
 msgid "800%"
-msgstr ""
+msgstr "800%"
 
 msgctxt "#30178"
 msgid "Super Game Boy"
-msgstr ""
+msgstr "Super Game Boy"
 
 msgctxt "#30179"
 msgid "Change settings regarding the Super Game Boy emulation."
@@ -691,11 +691,11 @@ msgstr "Consente di scegliere il BIOS del Super Game Boy da utilizzarsi con i re
 
 msgctxt "#30181"
 msgid "Super Game Boy (SGB1.sfc)"
-msgstr ""
+msgstr "Super Game Boy (SGB1.sfc)"
 
 msgctxt "#30182"
 msgid "Super Game Boy 2 (SGB2.sfc)"
-msgstr ""
+msgstr "Super Game Boy 2 (SGB2.sfc)"
 
 msgctxt "#30183"
 msgid "Hide the border when playing Super Game Boy games."
@@ -703,7 +703,7 @@ msgstr "Nascondi il bordo durante la riproduzione dei giochi Super Game Boy."
 
 msgctxt "#30184"
 msgid "Light Gun"
-msgstr "Cannone Leggero"
+msgstr "Pistola ottica"
 
 msgctxt "#30185"
 msgid "Change (touchscreen) light gun settings."
@@ -719,19 +719,19 @@ msgstr "Permette di invertire i pulsanti del grilletto e del cursore della pisto
 
 msgctxt "#30188"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30189"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30190"
 msgid "Low"
-msgstr ""
+msgstr "Basso"
 
 msgctxt "#30191"
 msgid "High"
-msgstr ""
+msgstr "Alto"
 
 msgctxt "#30192"
 msgid "PPU - Fast Mode"
@@ -743,7 +743,7 @@ msgstr "PPU (Video) - Deinterlacciamento"
 
 msgctxt "#30194"
 msgid "PPU - No Sprite Limit"
-msgstr "PPU - Nessun Limite Di Sprite"
+msgstr "PPU - Nessun limite di sprite"
 
 msgctxt "#30195"
 msgid "PPU - No VRAM Blocking"
