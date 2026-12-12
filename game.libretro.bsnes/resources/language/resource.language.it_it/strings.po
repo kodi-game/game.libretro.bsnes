@@ -31,23 +31,23 @@ msgstr "In amorevole ricordo di Near / Byuu"
 
 msgctxt "#30001"
 msgid "Preferred Aspect Ratio"
-msgstr "Proporzioni preferite"
+msgstr "Rapporto D'Aspetto (Aspect Ratio)"
 
 msgctxt "#30003"
 msgid "Blur Emulation"
-msgstr "Emulazione sfocatura"
+msgstr "Emulazione della Sfocatura"
 
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
-msgstr "Run-Ahead interno"
+msgstr "Funzione Interna di Run-Ahead"
 
 msgctxt "#30016"
 msgid "Coprocessors - Fast Mode"
-msgstr "Coprocessori - Modalità rapida"
+msgstr "Coprocessori - Modalità Rapida"
 
 msgctxt "#30017"
 msgid "Coprocessors - Prefer HLE"
-msgstr "Coprocessori - Preferisci HLE"
+msgstr "Coprocessori - Preferisci Emulazione ad Alto Livello (HLE)"
 
 msgctxt "#30018"
 msgid "Hotfixes"
@@ -55,11 +55,11 @@ msgstr "Hotfix"
 
 msgctxt "#30019"
 msgid "Entropy (randomization)"
-msgstr "Entropia (casualizzazione)"
+msgstr "Entropia (Randomizzazione)"
 
 msgctxt "#30020"
 msgid "CPU Fast Math"
-msgstr "Matematica rapida CPU"
+msgstr "Accelerazione del Calcolo Matematico della CPU"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -75,27 +75,27 @@ msgstr "Emulazione Pistola su Touchscreen"
 
 msgctxt "#30027"
 msgid "Super Scope Reverse Trigger Buttons"
-msgstr "Inverti pulsanti grilletto Super Scope"
+msgstr "Inverti Pulsanti di Grilletto e Cursore per la Pistola"
 
 msgctxt "#30028"
 msgid "Filter"
-msgstr "Filtro"
+msgstr "Filtra"
 
 msgctxt "#30029"
 msgid "Color Adjustment - Luminance"
-msgstr "Regolazione colore - Luminanza"
+msgstr "Regolazione Colore - Luminanza"
 
 msgctxt "#30030"
 msgid "Color Adjustment - Saturation"
-msgstr "Regolazione colore - Saturazione"
+msgstr "Regolazione Colore - Saturazione"
 
 msgctxt "#30031"
 msgid "Color Adjustment - Gamma"
-msgstr "Regolazione colore - Gamma"
+msgstr "Regolazione Colore - Gamma"
 
 msgctxt "#30032"
 msgid "Crop Vertical Overscan"
-msgstr "Ritaglia overscan verticale"
+msgstr "Ritaglia Overscan Verticale"
 
 msgctxt "#30033"
 msgid "Video"
@@ -107,7 +107,7 @@ msgstr "Cambia le impostazioni di uscita video."
 
 msgctxt "#30035"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Scegli le proporzioni preferite del contenuto. Si applica solo quando le proporzioni di RetroArch sono impostate su 'Fornito dal core' nelle impostazioni Video."
+msgstr "Definisce la proporzione scelta per il rapporto d'aspetto. Questo valore viene applicato correttamente solo se il rapporto d'aspetto nelle Impostazioni Video di RetroArch è configurato su 'Fornito dal Core'."
 
 msgctxt "#30036"
 msgid "1:1 PAR (Pixel Perfect)"
@@ -155,7 +155,7 @@ msgstr "Scegli tra nessun filtro e il filtro NTSC di blargg con opzioni per RF, 
 
 msgctxt "#30047"
 msgid "None"
-msgstr "Nessuno"
+msgstr "Nessuna"
 
 msgctxt "#30048"
 msgid "NTSC (RF)"
@@ -279,7 +279,7 @@ msgstr "150% (predefinito)"
 
 msgctxt "#30078"
 msgid "Enable faster emulation of the PPU at the cost of a minor reduction of accuracy. It is recommended to leave this on. NOTE: this must be enabled for the 'Deinterlace', 'No Sprite Limit' and the 'HD Mode 7' options to work."
-msgstr "Abilita l'emulazione più veloce della PPU al costo di una minore riduzione di accuratezza. Si consiglia di lasciarla accesa. NOTA: questo deve essere abilitato per le opzioni 'Deinterlace', 'Nessun limite di sprite' e 'Modalità HD 7' per funzionare."
+msgstr "Abilita l'emulazione più veloce della PPU al costo di una minore riduzione di accuratezza. Si consiglia di lasciarla accesa. NOTA: questo deve essere abilitato per le opzioni 'Deinterlace', 'No Sprite Limit' e 'HD Mode 7' per funzionare."
 
 msgctxt "#30079"
 msgid "Deinterlace all games by rendering internally at 480p. Performance penalty is almost non-existent, so it is recommended to leave this on."
@@ -703,7 +703,7 @@ msgstr "Nascondi il bordo durante la riproduzione dei giochi Super Game Boy."
 
 msgctxt "#30184"
 msgid "Light Gun"
-msgstr "Pistola ottica"
+msgstr "Cannone Leggero"
 
 msgctxt "#30185"
 msgid "Change (touchscreen) light gun settings."
@@ -743,7 +743,7 @@ msgstr "PPU (Video) - Deinterlacciamento"
 
 msgctxt "#30194"
 msgid "PPU - No Sprite Limit"
-msgstr "PPU - Nessun limite di sprite"
+msgstr "PPU - Nessun Limite Di Sprite"
 
 msgctxt "#30195"
 msgid "PPU - No VRAM Blocking"
