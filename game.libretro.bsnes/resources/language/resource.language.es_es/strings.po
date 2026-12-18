@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: game.libretro.bsnes\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-26 22:01i\n"
-"PO-Revision-Date: 2024-12-27 21:46+0000\n"
-"Last-Translator: José Antonio Alvarado <jalvarado0.eses@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 18:14+0000\n"
+"Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-bsnes/es_es/>\n"
 "Language: es_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - SNES / SFC (bsnes)"
@@ -31,23 +31,23 @@ msgstr "En cariñoso recuerdo de Near / Byuu"
 
 msgctxt "#30001"
 msgid "Preferred Aspect Ratio"
-msgstr "Relación de aspecto preferida"
+msgstr "Relación de Aspecto Preferida"
 
 msgctxt "#30003"
 msgid "Blur Emulation"
-msgstr "Emular difuminado"
+msgstr "Emular Difuminado"
 
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
-msgstr "Reducción predictiva de latencia interna"
+msgstr "Reducción Predictiva de Latencia Interna"
 
 msgctxt "#30016"
 msgid "Coprocessors - Fast Mode"
-msgstr "Coprocesadores: modo rápido"
+msgstr "Coprocesadores: Modo Rápido"
 
 msgctxt "#30017"
 msgid "Coprocessors - Prefer HLE"
-msgstr "Coprocesadores: preferir emulación de alto nivel (HLE)"
+msgstr "Coprocesadores: Preferir Emulación de Alto Nivel (HLE)"
 
 msgctxt "#30018"
 msgid "Hotfixes"
@@ -59,23 +59,23 @@ msgstr "Entropía (aleatorización)"
 
 msgctxt "#30020"
 msgid "CPU Fast Math"
-msgstr "Acelerar cálculos matemáticos de la CPU"
+msgstr "Acelerar Cálculos Matemáticos de la CPU"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
-msgstr "BIOS de Super Game Boy preferida (es necesario reiniciar)"
+msgstr "BIOS de Super Game Boy Preferida (Requiere Reiniciar)"
 
 msgctxt "#30025"
 msgid "Hide SGB Border"
-msgstr "Ocultar borde del Super Game Boy"
+msgstr "Ocultar Borde del Super Game Boy"
 
 msgctxt "#30026"
 msgid "Touchscreen Light Gun"
-msgstr "Usar la pantalla táctil como pistola de luz"
+msgstr "Usar la Pantalla Táctil como Pistola de Luz"
 
 msgctxt "#30027"
 msgid "Super Scope Reverse Trigger Buttons"
-msgstr "Invertir gatillos del Super Scope"
+msgstr "Invertir Gatillos del Super Scope"
 
 msgctxt "#30028"
 msgid "Filter"
@@ -83,19 +83,19 @@ msgstr "Filtro"
 
 msgctxt "#30029"
 msgid "Color Adjustment - Luminance"
-msgstr "Ajuste de color: luminosidad"
+msgstr "Ajuste de Color: Luminosidad"
 
 msgctxt "#30030"
 msgid "Color Adjustment - Saturation"
-msgstr "Ajuste de color: saturación"
+msgstr "Ajuste de Color: Saturación"
 
 msgctxt "#30031"
 msgid "Color Adjustment - Gamma"
-msgstr "Ajuste de color: gamma"
+msgstr "Ajuste de Color: Gamma"
 
 msgctxt "#30032"
 msgid "Crop Vertical Overscan"
-msgstr "Recortar sobrebarrido vertical"
+msgstr "Recortar Overscan Vertical"
 
 msgctxt "#30033"
 msgid "Video"
@@ -107,7 +107,7 @@ msgstr "Cambia los ajustes de la salida de vídeo."
 
 msgctxt "#30035"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Selecciona la relación de aspecto del contenido. Esta opción solo surtirá efecto cuando la relación de aspecto de RetroArch, en el apartado de ajustes de Vídeo, esté configurada como «Asignada por el núcleo»."
+msgstr "Permite elegir la relación de aspecto preferida del contenido. Solo se aplica cuando la relación de aspecto de RetroArch está en 'Proporcionada por el núcleo' en los ajustes de Vídeo."
 
 msgctxt "#30036"
 msgid "1:1 PAR (Pixel Perfect)"
@@ -143,11 +143,11 @@ msgstr "Simula la limitación de la resolución horizontal de un televisor SD di
 
 msgctxt "#30044"
 msgid "disabled"
-msgstr ""
+msgstr "desactivado"
 
 msgctxt "#30045"
 msgid "enabled"
-msgstr ""
+msgstr "activado"
 
 msgctxt "#30046"
 msgid "Choose between no filtering and blargg's NTSC filter with options for RF, Composite, S-Video, or RGB"
@@ -159,7 +159,7 @@ msgstr "Ninguna"
 
 msgctxt "#30048"
 msgid "NTSC (RF)"
-msgstr ""
+msgstr "NTSC (RF)"
 
 msgctxt "#30049"
 msgid "NTSC (Composite)"
@@ -167,15 +167,15 @@ msgstr "NTSC (Compuesto)"
 
 msgctxt "#30050"
 msgid "NTSC (S-Video)"
-msgstr ""
+msgstr "NTSC (S-Video)"
 
 msgctxt "#30051"
 msgid "NTSC (RGB)"
-msgstr ""
+msgstr "NTSC (RGB)"
 
 msgctxt "#30052"
 msgid "Adjust Luminance"
-msgstr "Ajustar luminosidad"
+msgstr "Ajustar Luminosidad"
 
 msgctxt "#30053"
 msgid "0%"
@@ -223,7 +223,7 @@ msgstr "100 % (por defecto)"
 
 msgctxt "#30064"
 msgid "Adjust Saturation"
-msgstr "Ajustar saturación"
+msgstr "Ajustar Saturación"
 
 msgctxt "#30065"
 msgid "110%"
@@ -267,7 +267,7 @@ msgstr "200 %"
 
 msgctxt "#30075"
 msgid "Adjust Gamma"
-msgstr "Ajustar gamma"
+msgstr "Ajustar Gamma"
 
 msgctxt "#30076"
 msgid "100%"
@@ -275,11 +275,11 @@ msgstr "100 %"
 
 msgctxt "#30077"
 msgid "150% (Default)"
-msgstr "150 % (valor predeterminado)"
+msgstr "150 % (Por defecto)"
 
 msgctxt "#30078"
 msgid "Enable faster emulation of the PPU at the cost of a minor reduction of accuracy. It is recommended to leave this on. NOTE: this must be enabled for the 'Deinterlace', 'No Sprite Limit' and the 'HD Mode 7' options to work."
-msgstr "Habilita una emulación más rápida de la PPU con una leve reducción de precisión. Se recomienda dejar esta opción activada. NOTA: esta opción debe estar activada para que funcionen las opciones «Desentrelazado», «Desactivar límite de sprites» y «Modo 7 en alta definición (HD)»."
+msgstr "Habilita una emulación más rápida de la PPU con una leve reducción de precisión. Se recomienda dejar esta opción activada. NOTA: esta opción debe estar activada para que funcionen las opciones 'PPU: Desentrelazado', 'PPU: Desactivar Límite de Sprites' y 'Modo 7 en Alta Definición (HD)'."
 
 msgctxt "#30079"
 msgid "Deinterlace all games by rendering internally at 480p. Performance penalty is almost non-existent, so it is recommended to leave this on."
@@ -291,11 +291,11 @@ msgstr "Elimina todos los límites en el número de sprites que se puedan repres
 
 msgctxt "#30081"
 msgid "Emulate a bug in older releases of ZSNES and Snes9x, where VRAM blocking was not emulated. A few older ROM hacks relied on this behavior and will render graphics incorrectly if this is not enabled. This option is extremely inaccurate and hurts PPU speed, so it is recommended to leave it disabled unless you need to play a game that is otherwise incompatible with this core."
-msgstr "Emula un defecto de las versiones antiguas de ZSNES y Snes9x, con las que no se emulaba el bloqueo de VRAM. Algunos «romhacks» antiguos dependían de este comportamiento y mostrarán sus gráficos incorrectamente si no se activa esta opción. Es sumamente inexacta y afecta a la velocidad de la PPU, así que se recomienda mantener esta opción desactivada a menos que necesites jugar a un juego que sea incompatible con este núcleo sin tal opción."
+msgstr "Emula un defecto de las versiones antiguas de ZSNES y Snes9x, que no emulaban el bloqueo de VRAM. Algunos hacks de ROM antiguos dependían de este comportamiento y muestran los gráficos incorrectamente si esta opción no está activada. Es sumamente imprecisa y reduce la velocidad de la PPU, así que se recomienda dejarla desactivada salvo que sea necesaria para jugar a un juego que, de otro modo, es incompatible con este núcleo."
 
 msgctxt "#30082"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30083"
 msgid "Change audio output settings."
@@ -311,11 +311,11 @@ msgstr "Aplica una interpolación cúbica al sonido para conservar un mayor rang
 
 msgctxt "#30086"
 msgid "Emulate a bug in ZSNES where echo RAM was treated as separate from APU RAM. Many older ROM hacks for Super Mario World relied on this behavior and will crash without this. This option is extremely inaccurate and should not be enabled unless required."
-msgstr "Emula un defecto de ZSNES en el que la RAM para ecos se trataba como una unidad independiente de la RAM de la APU. Muchos «romhacks» antiguos para Super Mario World dependían de este comportamiento y se colgarán si no existe. Esta opción es sumamente inexacta y no debería ser activada a menos que sea imprescindible."
+msgstr "Emula un defecto de ZSNES en el que la RAM para ecos se trataba como una unidad independiente de la RAM de la APU. Muchos hacks de ROM antiguos para Super Mario World dependían de este comportamiento y se cuelgan sin él. Esta opción es sumamente imprecisa y no debería activarse a menos que sea imprescindible."
 
 msgctxt "#30087"
 msgid "HD Mode 7"
-msgstr "Modo 7 en alta definición (HD)"
+msgstr "Modo 7 en Alta Definición (HD)"
 
 msgctxt "#30088"
 msgid "Change settings regarding Mode 7 graphics emulation."
@@ -371,7 +371,7 @@ msgstr "Muestra el efecto de mosaico de los gráficos en Modo 7 al aumentar su e
 
 msgctxt "#30101"
 msgid "Emulation Hacks and Enhancements"
-msgstr "Arreglos y mejoras de emulación"
+msgstr "Arreglos y Mejoras de Emulación"
 
 msgctxt "#30102"
 msgid "Apply emulation hacks, enhancements and hotfixes."
@@ -415,11 +415,11 @@ msgstr "Selecciona el nivel de aleatoriedad de la memoria y los registros. En ca
 
 msgctxt "#30112"
 msgid "Provide computation results immediately. CPU multiplication and division take time to complete on a real SNES. Older emulators did not simulate these delays and thus some older ROM hacks do not wait for math operations to complete and need this hack."
-msgstr "Produce los resultados de computación de forma inmediata. Las multiplicaciones y divisiones vía CPU tardan un tiempo en llevarse a cabo en una SNES real. Los emuladores más antiguos no simulaban estos retrasos, por lo que ciertos «romhacks» antiguos no esperan a que se completen los cálculos matemáticos y necesitan esta corrección."
+msgstr "Produce los resultados de computación de forma inmediata. Las multiplicaciones y divisiones de la CPU tardan un tiempo en completarse en una SNES real. Los emuladores más antiguos no simulaban estos retrasos, por lo que algunos hacks de ROM antiguos no esperan a que se completen los cálculos y necesitan este hack."
 
 msgctxt "#30113"
 msgid "Over-/Downclocking"
-msgstr "Subir/bajar velocidad de CPU"
+msgstr "Subir/Bajar Velocidad de CPU"
 
 msgctxt "#30114"
 msgid "Change the speed of the emulated hardware."
@@ -679,7 +679,7 @@ msgstr "800 %"
 
 msgctxt "#30178"
 msgid "Super Game Boy"
-msgstr ""
+msgstr "Super Game Boy"
 
 msgctxt "#30179"
 msgid "Change settings regarding the Super Game Boy emulation."
@@ -691,11 +691,11 @@ msgstr "Selecciona la BIOS de Super Game Boy que se utilizará con los juegos co
 
 msgctxt "#30181"
 msgid "Super Game Boy (SGB1.sfc)"
-msgstr ""
+msgstr "Super Game Boy (SGB1.sfc)"
 
 msgctxt "#30182"
 msgid "Super Game Boy 2 (SGB2.sfc)"
-msgstr ""
+msgstr "Super Game Boy 2 (SGB2.sfc)"
 
 msgctxt "#30183"
 msgid "Hide the border when playing Super Game Boy games."
@@ -703,7 +703,7 @@ msgstr "Oculta el borde al ejecutar juegos con Super Game Boy."
 
 msgctxt "#30184"
 msgid "Light Gun"
-msgstr "Pistola de luz"
+msgstr "Pistola de Luz"
 
 msgctxt "#30185"
 msgid "Change (touchscreen) light gun settings."
@@ -719,47 +719,47 @@ msgstr "Invierte los botones de gatillo y cursor del Super Scope en la pantalla 
 
 msgctxt "#30188"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30189"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30190"
 msgid "Low"
-msgstr ""
+msgstr "Bajo"
 
 msgctxt "#30191"
 msgid "High"
-msgstr ""
+msgstr "Alto"
 
 msgctxt "#30192"
 msgid "PPU - Fast Mode"
-msgstr "PPU: modo rápido"
+msgstr "PPU: Modo Rápido"
 
 msgctxt "#30193"
 msgid "PPU - Deinterlace"
-msgstr "PPU: desentrelazado"
+msgstr "PPU: Desentrelazado"
 
 msgctxt "#30194"
 msgid "PPU - No Sprite Limit"
-msgstr "PPU: desactivar límite de sprites"
+msgstr "PPU: Desactivar Límite de Sprites"
 
 msgctxt "#30195"
 msgid "PPU - No VRAM Blocking"
-msgstr "PPU: eliminar bloqueo de VRAM"
+msgstr "PPU: Eliminar Bloqueo de VRAM"
 
 msgctxt "#30196"
 msgid "DSP - Fast Mode"
-msgstr "DSP: modo rápido"
+msgstr "DSP: Modo Rápido"
 
 msgctxt "#30197"
 msgid "DSP - Cubic Interpolation"
-msgstr "DSP: interpolación cúbica"
+msgstr "DSP: Interpolación Cúbica"
 
 msgctxt "#30198"
 msgid "DSP - Echo Shadow RAM"
-msgstr "DSP: duplicación de RAM para ecos"
+msgstr "DSP: Duplicación de RAM para Ecos"
 
 msgctxt "#30199"
 msgid "Scale"
@@ -767,7 +767,7 @@ msgstr "Escalar"
 
 msgctxt "#30200"
 msgid "Perspective Correction"
-msgstr "Corrección de perspectiva"
+msgstr "Corrección de Perspectiva"
 
 msgctxt "#30201"
 msgid "Supersampling"
@@ -775,7 +775,7 @@ msgstr "Supermuestreo"
 
 msgctxt "#30202"
 msgid "HD->SD Mosaic"
-msgstr "Mosaico de alta a baja definición"
+msgstr "Mosaico de Alta a Baja Definición"
 
 msgctxt "#30203"
 msgid "CPU"
