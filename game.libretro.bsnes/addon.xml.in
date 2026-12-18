@@ -49,6 +49,7 @@
 		<description lang="ru_RU">bsnes — это мультиплатформенный эмулятор Super Nintendo (Super Famicom) от Near / Byuu, в котором основное внимание уделяется производительности, функциям и простоте использования.</description>
 		<description lang="sv_SE">bsnes är en Super Nintendo (Super Famicom)-emulator för flera plattformar från Near / Byuu som fokuserar på prestanda, funktioner och användarvänlighet.</description>
 		<description lang="zh_CN">bsnes 是一款来自 Near/Byuu 的多平台超级任天堂（Super Famicom）模拟器，专注于性能、功能和易用性。</description>
+		<disclaimer lang="ca_ES">En record afectuós de Near / Byuu</disclaimer>
 		<disclaimer lang="cs_CZ">S láskou na památku Near / Byuu</disclaimer>
 		<disclaimer lang="da_DK">I kærligt minde om Near / Byuu</disclaimer>
 		<disclaimer lang="de_DE">In liebevoller Erinnerung an Near / Byuu</disclaimer>
