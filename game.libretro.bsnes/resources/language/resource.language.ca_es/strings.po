@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.bsnes\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-26 22:01i\n"
-"PO-Revision-Date: 2026-12-12 08:27+0000\n"
+"PO-Revision-Date: 2026-12-23 10:50+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-bsnes/ca_es/>\n"
 "Language: ca_es\n"
@@ -19,11 +19,11 @@ msgstr ""
 
 msgctxt "Addon Summary"
 msgid "Nintendo - SNES / SFC (bsnes)"
-msgstr ""
+msgstr "Nintendo - SNES / SFC (bsnes)"
 
 msgctxt "Addon Description"
 msgid "bsnes is a multi-platform Super Nintendo (Super Famicom) emulator from Near / Byuu that focuses on performance, features, and ease of use."
-msgstr ""
+msgstr "bsnes és un emulador multiplataforma de Super Nintendo (Super Famicom) de Near / Byuu que se centra en el rendiment, les funcions i la facilitat d'ús."
 
 msgctxt "Addon Disclaimer"
 msgid "In loving memory of Near / Byuu"
@@ -39,7 +39,7 @@ msgstr "Emular el difuminat"
 
 msgctxt "#30015"
 msgid "Internal Run-Ahead"
-msgstr "Reducció predictiva de la latència interna"
+msgstr "Execució anticipada interna"
 
 msgctxt "#30016"
 msgid "Coprocessors - Fast Mode"
@@ -55,11 +55,11 @@ msgstr "Correccions"
 
 msgctxt "#30019"
 msgid "Entropy (randomization)"
-msgstr "Entropía (aleatori)"
+msgstr "Entropia (aleatorització)"
 
 msgctxt "#30020"
 msgid "CPU Fast Math"
-msgstr "Acceleració càlculs matemàtics a la CPU"
+msgstr "Càlcul ràpid de la CPU"
 
 msgctxt "#30024"
 msgid "Preferred Super Game Boy BIOS (Restart Required)"
@@ -115,7 +115,7 @@ msgstr "1:1 PAR (Píxel perfecte)"
 
 msgctxt "#30037"
 msgid "4:3 DAR"
-msgstr ""
+msgstr "4:3 DAR"
 
 msgctxt "#30038"
 msgid "Remove N lines from the top and bottom of the screen to simulate the bezel of a television of the SNES era."
@@ -139,19 +139,19 @@ msgstr "16 Línies"
 
 msgctxt "#30043"
 msgid "Simulate the limited horizontal resolution of SDTVs by blurring together horizontally-adjacent pixels. Some games depend on this to emulate a transparency effect."
-msgstr "Simula la limitació de resolució horitzontal d'un televisor SD difuminant els píxels que estiguin adjacents horitzontalment. Certs jocs necessiten aquest efecte per simular la transparencia."
+msgstr "Simula la resolució horitzontal limitada dels televisors de definició estàndard barrejant amb un desenfocament els píxels adjacents horitzontalment. Alguns jocs en depenen per emular un efecte de transparència."
 
 msgctxt "#30044"
 msgid "disabled"
-msgstr ""
+msgstr "desactivat"
 
 msgctxt "#30045"
 msgid "enabled"
-msgstr ""
+msgstr "activat"
 
 msgctxt "#30046"
 msgid "Choose between no filtering and blargg's NTSC filter with options for RF, Composite, S-Video, or RGB"
-msgstr "Selecciona entre cap filtre i el filtre NTSC de blargg amb opcions per RF, Composició, S-Video o RGB"
+msgstr "Trieu entre no aplicar cap filtre o el filtre NTSC de blargg, amb opcions per a RF, compost, S-Video o RGB"
 
 msgctxt "#30047"
 msgid "None"
@@ -159,19 +159,19 @@ msgstr "Cap"
 
 msgctxt "#30048"
 msgid "NTSC (RF)"
-msgstr ""
+msgstr "NTSC (RF)"
 
 msgctxt "#30049"
 msgid "NTSC (Composite)"
-msgstr "NTSC (Composició)"
+msgstr "NTSC (compost)"
 
 msgctxt "#30050"
 msgid "NTSC (S-Video)"
-msgstr ""
+msgstr "NTSC (S-Video)"
 
 msgctxt "#30051"
 msgid "NTSC (RGB)"
-msgstr ""
+msgstr "NTSC (RGB)"
 
 msgctxt "#30052"
 msgid "Adjust Luminance"
@@ -179,43 +179,43 @@ msgstr "Ajustar brillantor"
 
 msgctxt "#30053"
 msgid "0%"
-msgstr ""
+msgstr "0 %"
 
 msgctxt "#30054"
 msgid "10%"
-msgstr ""
+msgstr "10 %"
 
 msgctxt "#30055"
 msgid "20%"
-msgstr ""
+msgstr "20 %"
 
 msgctxt "#30056"
 msgid "30%"
-msgstr ""
+msgstr "30 %"
 
 msgctxt "#30057"
 msgid "40%"
-msgstr ""
+msgstr "40 %"
 
 msgctxt "#30058"
 msgid "50%"
-msgstr ""
+msgstr "50 %"
 
 msgctxt "#30059"
 msgid "60%"
-msgstr ""
+msgstr "60 %"
 
 msgctxt "#30060"
 msgid "70%"
-msgstr ""
+msgstr "70 %"
 
 msgctxt "#30061"
 msgid "80%"
-msgstr ""
+msgstr "80 %"
 
 msgctxt "#30062"
 msgid "90%"
-msgstr ""
+msgstr "90 %"
 
 msgctxt "#30063"
 msgid "100% (Default)"
@@ -227,43 +227,43 @@ msgstr "Ajustar saturació"
 
 msgctxt "#30065"
 msgid "110%"
-msgstr ""
+msgstr "110 %"
 
 msgctxt "#30066"
 msgid "120%"
-msgstr ""
+msgstr "120 %"
 
 msgctxt "#30067"
 msgid "130%"
-msgstr ""
+msgstr "130 %"
 
 msgctxt "#30068"
 msgid "140%"
-msgstr ""
+msgstr "140 %"
 
 msgctxt "#30069"
 msgid "150%"
-msgstr ""
+msgstr "150 %"
 
 msgctxt "#30070"
 msgid "160%"
-msgstr ""
+msgstr "160 %"
 
 msgctxt "#30071"
 msgid "170%"
-msgstr ""
+msgstr "170 %"
 
 msgctxt "#30072"
 msgid "180%"
-msgstr ""
+msgstr "180 %"
 
 msgctxt "#30073"
 msgid "190%"
-msgstr ""
+msgstr "190 %"
 
 msgctxt "#30074"
 msgid "200%"
-msgstr ""
+msgstr "200 %"
 
 msgctxt "#30075"
 msgid "Adjust Gamma"
@@ -271,7 +271,7 @@ msgstr "Ajustar el factor Gamma"
 
 msgctxt "#30076"
 msgid "100%"
-msgstr ""
+msgstr "100 %"
 
 msgctxt "#30077"
 msgid "150% (Default)"
@@ -279,7 +279,7 @@ msgstr "150% (Per defecte)"
 
 msgctxt "#30078"
 msgid "Enable faster emulation of the PPU at the cost of a minor reduction of accuracy. It is recommended to leave this on. NOTE: this must be enabled for the 'Deinterlace', 'No Sprite Limit' and the 'HD Mode 7' options to work."
-msgstr "Activa l'emulació ràpida de la PPU a costa d'una reducció de la precisió. Es recomana deixar-ho activat. NOTA: Això ha d'estar activat perquè funcionin les opcions de desentrellaçament, desactivar límit de sprites i Mode 7 en alta resolució."
+msgstr "Habilita una emulació més ràpida de la PPU a costa d'una petita reducció de la precisió. Es recomana deixar-ho activat. NOTA: ha d'estar activat perquè funcionin les opcions «Desentrellaçament», «Sense límit de sprites» i «Mode 7 en HD»."
 
 msgctxt "#30079"
 msgid "Deinterlace all games by rendering internally at 480p. Performance penalty is almost non-existent, so it is recommended to leave this on."
@@ -311,11 +311,11 @@ msgstr "Aplica interpolació cúbica al so, conservant més rang de freqüèncie
 
 msgctxt "#30086"
 msgid "Emulate a bug in ZSNES where echo RAM was treated as separate from APU RAM. Many older ROM hacks for Super Mario World relied on this behavior and will crash without this. This option is extremely inaccurate and should not be enabled unless required."
-msgstr "Simula un error a ZSNES en el qual la memòria RAM per a ecos era tractada com una part independent de la RAM de la APU. Alguns romhacks antics de Super Mario Wolrd depenen d'aquest error per a funcionar. Aquesta opció és molt inestable i no s'ha d'activar a no ser que sigui imprescindible."
+msgstr "Emula un error de ZSNES pel qual la RAM d'eco es tractava com si estigués separada de la RAM de l'APU. Molts hacks de ROM antics de Super Mario World depenien d'aquest comportament i fallen sense això. Aquesta opció és extremament imprecisa i no s'hauria d'habilitar si no és necessari."
 
 msgctxt "#30087"
 msgid "HD Mode 7"
-msgstr "Mode HD 7"
+msgstr "Mode 7 en HD"
 
 msgctxt "#30088"
 msgid "Change settings regarding Mode 7 graphics emulation."
@@ -327,47 +327,47 @@ msgstr "Augmenta la resolució horitzontal i vertical dels gràfics en el Mode 7
 
 msgctxt "#30090"
 msgid "240p (1x)"
-msgstr ""
+msgstr "240p (1x)"
 
 msgctxt "#30091"
 msgid "480p (2x)"
-msgstr ""
+msgstr "480p (2x)"
 
 msgctxt "#30092"
 msgid "720p (3x)"
-msgstr ""
+msgstr "720p (3x)"
 
 msgctxt "#30093"
 msgid "960p (4x)"
-msgstr ""
+msgstr "960p (4x)"
 
 msgctxt "#30094"
 msgid "1200p (5x)"
-msgstr ""
+msgstr "1200p (5x)"
 
 msgctxt "#30095"
 msgid "1440p (6x)"
-msgstr ""
+msgstr "1440p (6x)"
 
 msgctxt "#30096"
 msgid "1680p (7x)"
-msgstr ""
+msgstr "1680p (7x)"
 
 msgctxt "#30097"
 msgid "1920p (8x)"
-msgstr ""
+msgstr "1920p (8x)"
 
 msgctxt "#30098"
 msgid "Correct the perspective of the Mode 7 graphics used in certain games by working around some limitations of the integer math used by the SNES."
-msgstr "Corregeix la perspectiva dels gràfics en el Mode 7 que s'utilitza en certs jocs, corregint les limitacions dels càlculs amb nombres enters que fa la SNES."
+msgstr "Corregeix la perspectiva dels gràfics del Mode 7 que utilitzen alguns jocs, esquivant algunes limitacions dels càlculs amb nombres enters de la SNES."
 
 msgctxt "#30099"
 msgid "Supersample the Mode 7 graphics used in certain games. Combined with higher Mode 7 scale factors, it produces an effect similar to anti-aliasing."
-msgstr "Sobremostreig els gràfics en Mode 7 que fan servir certs jocs. Combinat amb un factor d'escala alt del Mode 7, produeix un efecte similar al suavitzat de vores."
+msgstr "Aplica el supermostreig als gràfics del Mode 7 que utilitzen alguns jocs. Combinat amb factors d'escala més alts del Mode 7, produeix un efecte semblant al suavitzat de vores."
 
 msgctxt "#30100"
 msgid "Show the mosaic effect of Mode 7 graphics even when upscaling them."
-msgstr "Mostra l'efecte de mosaic dels gràfics en el mode 7 si augmenta l'escala."
+msgstr "Mostra l'efecte de mosaic dels gràfics del Mode 7 fins i tot quan s'amplien."
 
 msgctxt "#30101"
 msgid "Emulation Hacks and Enhancements"
@@ -379,7 +379,7 @@ msgstr "Aplica correccions de l'emulació, optimitzacions i revisions."
 
 msgctxt "#30103"
 msgid "Simulate the system ahead of time and roll back to reduce input latency. Has very high system requirements."
-msgstr "Simula el sistema per avançat i després executa'l per reduir la latència d'entrada. Aquesta opció té requisits de sistema molt alts."
+msgstr "Simula el sistema per endavant i després torna enrere per reduir la latència d'entrada. Té uns requisits de sistema molt alts."
 
 msgctxt "#30104"
 msgid "1 frame"
@@ -399,11 +399,11 @@ msgstr "4 fotogrames"
 
 msgctxt "#30108"
 msgid "Enable faster emulation of the coprocessors at the cost of a minor reduction of accuracy. It is recommended to leave this on."
-msgstr "Habilitat l'emulació ràpida dels coprocessadors a costa d'una petita reducció de la precisió. Es recomana deixar aquesta opció activada."
+msgstr "Habilita l'emulació ràpida dels coprocessadors a costa d'una petita reducció de la precisió. Es recomana deixar aquesta opció activada."
 
 msgctxt "#30109"
 msgid "When this option is enabled, less accurate HLE emulation will always be used when available. If disabled, HLE will only be used when LLE firmware is missing."
-msgstr "Quan aquesta opció està activada, es farà servir una emulació d'alt nivell amb menys precisió si està disponible. En cas contrari, només es farà servir l'emulació d'alt nivell quan no es trobi dins del firmware."
+msgstr "Si aquesta opció està activada, s'utilitza sempre l'emulació HLE, menys precisa, quan està disponible. Si està desactivada, l'HLE només s'utilitza quan falta el microprogramari LLE."
 
 msgctxt "#30110"
 msgid "Even commercially licensed and officially released software is sometimes shipped with bugs. This option will correct certain issues that occurred even on real hardware."
@@ -411,15 +411,15 @@ msgstr "A vegades, els programes comercials també poden contenir errors. Aquest
 
 msgctxt "#30111"
 msgid "Choose the level of randomization of the memory and registers. If set to None, all memory and registers are initialized to constant values at startup. Low randomization provides the most accurate representation of a real system. High randomizes as much as possible."
-msgstr "Selecciona el nivell d'aleatoritat de la memòria i els registres. Si selecciones 'cap', tota la memòria els registres s'iniciaran al principi amb uns valors constants. Si selecciones 'baixa', ofereix la representació més fidel al sistema real. Si selecciones 'alta' produeix uns valors que son el més aleatoris possibles."
+msgstr "Trieu el nivell d'aleatorització de la memòria i dels registres. Amb «Cap», tota la memòria i tots els registres s'inicialitzen amb valors constants en arrencar. L'aleatorització «Baixa» és la representació més precisa d'un sistema real. L'«Alta» aleatoritza tant com és possible."
 
 msgctxt "#30112"
 msgid "Provide computation results immediately. CPU multiplication and division take time to complete on a real SNES. Older emulators did not simulate these delays and thus some older ROM hacks do not wait for math operations to complete and need this hack."
-msgstr "Produeix els resultats de la computació de forma inmediata. Les multiplicacions i quocients amb la CPU tarden un temps a fer-se a una SNES real. Els emuladors més antics simulaven aquests retards, així que alguns romhacks antics necessiten aquesta correcció per funcionar correctament."
+msgstr "Dona els resultats dels càlculs immediatament. En una SNES real, les multiplicacions i divisions de la CPU triguen un temps a completar-se. Els emuladors antics no simulaven aquests retards i, per això, alguns hacks de ROM antics no esperen que s'acabin les operacions matemàtiques i necessiten aquest hack."
 
 msgctxt "#30113"
 msgid "Over-/Downclocking"
-msgstr "Augmentar/Disminuir velocitat de la CPU"
+msgstr "Augment/reducció de freqüència"
 
 msgctxt "#30114"
 msgid "Change the speed of the emulated hardware."
@@ -427,91 +427,91 @@ msgstr "Canvia la velocitat d'emulació del maquinari."
 
 msgctxt "#30115"
 msgid "Overclock or downclock the CPU. Setting this value above 100% may reduce loading times and remove slowdown. Use with caution as it may also cause some games to crash or exhibit other issues."
-msgstr "Augmentar o disminuir la velocitat de la CPU. Un valor més alt que el 100% pot reduir els temps de càrrega i entorpiments. Fes servir-ho amb precaució perquè també pot provocar bloquejos o altres problemes en alguns jocs."
+msgstr "Augmentar o disminuir la velocitat de la CPU. Un valor més alt que el 100% pot reduir els temps de càrrega i els alentiments. Fes servir-ho amb precaució perquè també pot provocar bloquejos o altres problemes en alguns jocs."
 
 msgctxt "#30116"
 msgid "210%"
-msgstr ""
+msgstr "210 %"
 
 msgctxt "#30117"
 msgid "220%"
-msgstr ""
+msgstr "220 %"
 
 msgctxt "#30118"
 msgid "230%"
-msgstr ""
+msgstr "230 %"
 
 msgctxt "#30119"
 msgid "240%"
-msgstr ""
+msgstr "240 %"
 
 msgctxt "#30120"
 msgid "250%"
-msgstr ""
+msgstr "250 %"
 
 msgctxt "#30121"
 msgid "260%"
-msgstr ""
+msgstr "260 %"
 
 msgctxt "#30122"
 msgid "270%"
-msgstr ""
+msgstr "270 %"
 
 msgctxt "#30123"
 msgid "280%"
-msgstr ""
+msgstr "280 %"
 
 msgctxt "#30124"
 msgid "290%"
-msgstr ""
+msgstr "290 %"
 
 msgctxt "#30125"
 msgid "300%"
-msgstr ""
+msgstr "300 %"
 
 msgctxt "#30126"
 msgid "310%"
-msgstr ""
+msgstr "310 %"
 
 msgctxt "#30127"
 msgid "320%"
-msgstr ""
+msgstr "320 %"
 
 msgctxt "#30128"
 msgid "330%"
-msgstr ""
+msgstr "330 %"
 
 msgctxt "#30129"
 msgid "340%"
-msgstr ""
+msgstr "340 %"
 
 msgctxt "#30130"
 msgid "350%"
-msgstr ""
+msgstr "350 %"
 
 msgctxt "#30131"
 msgid "360%"
-msgstr ""
+msgstr "360 %"
 
 msgctxt "#30132"
 msgid "370%"
-msgstr ""
+msgstr "370 %"
 
 msgctxt "#30133"
 msgid "380%"
-msgstr ""
+msgstr "380 %"
 
 msgctxt "#30134"
 msgid "390%"
-msgstr ""
+msgstr "390 %"
 
 msgctxt "#30135"
 msgid "400%"
-msgstr ""
+msgstr "400 %"
 
 msgctxt "#30136"
 msgid "Overclock or downclock the Super Accelerator 1 (SA-1) chip. Setting this value above 100% may improve performance in games that support the SA-1 chip. Use with caution, as it may also cause some games to crash or exhibit other issues."
-msgstr "Augmentar o disminuir la velocitat del Super Accelerator (SA-1) Un valor més alt que el 100% pot millorar el rendiment en jocs que tinguin suport de Super Accelerator (SA-1). Fes servir-ho amb precaució perquè també pot provocar bloquejos o altres problemes en alguns jocs."
+msgstr "Augmentar o disminuir la velocitat del xip Super Accelerator 1 (SA-1). Un valor més alt que el 100% pot millorar el rendiment en jocs que tinguin suport de Super Accelerator (SA-1). Fes servir-ho amb precaució perquè també pot provocar bloquejos o altres problemes en alguns jocs."
 
 msgctxt "#30137"
 msgid "Overclock or downclock the SuperFX coprocessor. Setting this value above 100% may improve performance in games that support the SuperFX. Use with caution, as it may also cause some games to crash or exhibit other issues."
@@ -519,167 +519,167 @@ msgstr "Augmentar o disminuir la velocitat del coprocessador SuperFX. Un valor m
 
 msgctxt "#30138"
 msgid "410%"
-msgstr ""
+msgstr "410 %"
 
 msgctxt "#30139"
 msgid "420%"
-msgstr ""
+msgstr "420 %"
 
 msgctxt "#30140"
 msgid "430%"
-msgstr ""
+msgstr "430 %"
 
 msgctxt "#30141"
 msgid "440%"
-msgstr ""
+msgstr "440 %"
 
 msgctxt "#30142"
 msgid "450%"
-msgstr ""
+msgstr "450 %"
 
 msgctxt "#30143"
 msgid "460%"
-msgstr ""
+msgstr "460 %"
 
 msgctxt "#30144"
 msgid "470%"
-msgstr ""
+msgstr "470 %"
 
 msgctxt "#30145"
 msgid "480%"
-msgstr ""
+msgstr "480 %"
 
 msgctxt "#30146"
 msgid "490%"
-msgstr ""
+msgstr "490 %"
 
 msgctxt "#30147"
 msgid "500%"
-msgstr ""
+msgstr "500 %"
 
 msgctxt "#30148"
 msgid "510%"
-msgstr ""
+msgstr "510 %"
 
 msgctxt "#30149"
 msgid "520%"
-msgstr ""
+msgstr "520 %"
 
 msgctxt "#30150"
 msgid "530%"
-msgstr ""
+msgstr "530 %"
 
 msgctxt "#30151"
 msgid "540%"
-msgstr ""
+msgstr "540 %"
 
 msgctxt "#30152"
 msgid "550%"
-msgstr ""
+msgstr "550 %"
 
 msgctxt "#30153"
 msgid "560%"
-msgstr ""
+msgstr "560 %"
 
 msgctxt "#30154"
 msgid "570%"
-msgstr ""
+msgstr "570 %"
 
 msgctxt "#30155"
 msgid "580%"
-msgstr ""
+msgstr "580 %"
 
 msgctxt "#30156"
 msgid "590%"
-msgstr ""
+msgstr "590 %"
 
 msgctxt "#30157"
 msgid "600%"
-msgstr ""
+msgstr "600 %"
 
 msgctxt "#30158"
 msgid "610%"
-msgstr ""
+msgstr "610 %"
 
 msgctxt "#30159"
 msgid "620%"
-msgstr ""
+msgstr "620 %"
 
 msgctxt "#30160"
 msgid "630%"
-msgstr ""
+msgstr "630 %"
 
 msgctxt "#30161"
 msgid "640%"
-msgstr ""
+msgstr "640 %"
 
 msgctxt "#30162"
 msgid "650%"
-msgstr ""
+msgstr "650 %"
 
 msgctxt "#30163"
 msgid "660%"
-msgstr ""
+msgstr "660 %"
 
 msgctxt "#30164"
 msgid "670%"
-msgstr ""
+msgstr "670 %"
 
 msgctxt "#30165"
 msgid "680%"
-msgstr ""
+msgstr "680 %"
 
 msgctxt "#30166"
 msgid "690%"
-msgstr ""
+msgstr "690 %"
 
 msgctxt "#30167"
 msgid "700%"
-msgstr ""
+msgstr "700 %"
 
 msgctxt "#30168"
 msgid "710%"
-msgstr ""
+msgstr "710 %"
 
 msgctxt "#30169"
 msgid "720%"
-msgstr ""
+msgstr "720 %"
 
 msgctxt "#30170"
 msgid "730%"
-msgstr ""
+msgstr "730 %"
 
 msgctxt "#30171"
 msgid "740%"
-msgstr ""
+msgstr "740 %"
 
 msgctxt "#30172"
 msgid "750%"
-msgstr ""
+msgstr "750 %"
 
 msgctxt "#30173"
 msgid "760%"
-msgstr ""
+msgstr "760 %"
 
 msgctxt "#30174"
 msgid "770%"
-msgstr ""
+msgstr "770 %"
 
 msgctxt "#30175"
 msgid "780%"
-msgstr ""
+msgstr "780 %"
 
 msgctxt "#30176"
 msgid "790%"
-msgstr ""
+msgstr "790 %"
 
 msgctxt "#30177"
 msgid "800%"
-msgstr ""
+msgstr "800 %"
 
 msgctxt "#30178"
 msgid "Super Game Boy"
-msgstr ""
+msgstr "Super Game Boy"
 
 msgctxt "#30179"
 msgid "Change settings regarding the Super Game Boy emulation."
@@ -691,11 +691,11 @@ msgstr "Selecciona la BIOS preferida de Super Game Boy que s'utilitzarà amb els
 
 msgctxt "#30181"
 msgid "Super Game Boy (SGB1.sfc)"
-msgstr ""
+msgstr "Super Game Boy (SGB1.sfc)"
 
 msgctxt "#30182"
 msgid "Super Game Boy 2 (SGB2.sfc)"
-msgstr ""
+msgstr "Super Game Boy 2 (SGB2.sfc)"
 
 msgctxt "#30183"
 msgid "Hide the border when playing Super Game Boy games."
@@ -707,7 +707,7 @@ msgstr "Pistola de llum"
 
 msgctxt "#30185"
 msgid "Change (touchscreen) light gun settings."
-msgstr "Canvia (pantalla tàctil) la configuració de la pistola de llum."
+msgstr "Canvia la configuració de la pistola de llum (pantalla tàctil)."
 
 msgctxt "#30186"
 msgid "Enable Super Scope input for touchscreen devices."
@@ -715,23 +715,23 @@ msgstr "Activa l'entrada de Super Scope per dispositius tàctils."
 
 msgctxt "#30187"
 msgid "Reverse the Super Scope trigger and cursor buttons with the touchscreen lightgun."
-msgstr "Inverteix els botons de gatell i ratolí del Super Scope a la pantalla tàctil."
+msgstr "Inverteix els botons Fire (gatell) i Cursor del Super Scope amb la pistola de llum de la pantalla tàctil."
 
 msgctxt "#30188"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30189"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30190"
 msgid "Low"
-msgstr ""
+msgstr "Baixa"
 
 msgctxt "#30191"
 msgid "High"
-msgstr ""
+msgstr "Alta"
 
 msgctxt "#30192"
 msgid "PPU - Fast Mode"
@@ -743,7 +743,7 @@ msgstr "Desentrellaçament PPU"
 
 msgctxt "#30194"
 msgid "PPU - No Sprite Limit"
-msgstr "Sense límit de fotogrames - PPU"
+msgstr "PPU - Sense límit de sprites"
 
 msgctxt "#30195"
 msgid "PPU - No VRAM Blocking"
@@ -759,7 +759,7 @@ msgstr "DSP - Interpolació cúbica"
 
 msgctxt "#30198"
 msgid "DSP - Echo Shadow RAM"
-msgstr "DSP - Duplicació de memòria RAM per eco"
+msgstr "DSP - RAM d'eco separada"
 
 msgctxt "#30199"
 msgid "Scale"
@@ -771,15 +771,15 @@ msgstr "Correcció de perspectiva"
 
 msgctxt "#30201"
 msgid "Supersampling"
-msgstr "Sobre mostreig"
+msgstr "Supermostreig"
 
 msgctxt "#30202"
 msgid "HD->SD Mosaic"
-msgstr "HD -> Mosaic SD"
+msgstr "Mosaic HD->SD"
 
 msgctxt "#30203"
 msgid "CPU"
-msgstr "CPU760%"
+msgstr "CPU"
 
 msgctxt "#30204"
 msgid "SA-1 Coprocessor"
